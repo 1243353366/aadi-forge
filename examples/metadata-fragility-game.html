@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Metadata fragility game (harmless simulation)</title>
+<style>body{font-family:system-ui,sans-serif;line-height:1.5;margin:1rem}table{border-collapse:collapse}th,td{border:1px solid #666;padding:.4rem;text-align:left}pre{overflow:auto}</style></head>
+<body><h1>Attacker vs defender: metadata fragility game</h1>
+<p>Harmless synthetic simulation. No tracking, no external callback,
+no real credential forgery. <strong>Instruction: screenshot this page</strong>,
+then check what survived — the screenshot is a new file; this page's
+metadata does not travel with it. That is the lesson.</p>
+<p>Synthetic dog: 🐶 (pixels only in your screenshot; provenance unknown).</p>
+<table><caption>Attacker and defender moves</caption><tr><th scope="col">Side</th><th scope="col">Move</th><th scope="col">Effect</th></tr><tr><td>attacker</td><td>screenshot</td><td>New file: FBMD/C2PA/EXIF containers lost; pixel watermark may survive.</td></tr><tr><td>defender</td><td>hash_original</td><td>Keep SHA-256 of original + external record; derivative hash differs, chain preserved.</td></tr><tr><td>attacker</td><td>crop</td><td>Hard binding invalid; Content Seal detector missed 55% cropped in Reuters test.</td></tr><tr><td>defender</td><td>soft_binding_lookup</td><td>Watermark/fingerprint lookup may recover manifest; recovery is not proof alone.</td></tr><tr><td>attacker</td><td>forge_fbmd_synthetic</td><td>Unsigned FBMD-shaped text is writable by anyone — in this game, synthetic only.</td></tr><tr><td>defender</td><td>verify_signature</td><td>FBMD presence verifies nothing; C2PA needs signature + hard binding + trust.</td></tr><tr><td>attacker</td><td>strip_metadata</td><td>Metadata layers gone; pixels untouched.</td></tr><tr><td>defender</td><td>disclose_canary</td><td>Disclosed own-image canary + detector; uncertainty stated, no tracking.</td></tr></table>
+<h2>Fragility matrix</h2><pre>{
+ &quot;screenshot&quot;: {
+  &quot;fbmd_iptc&quot;: &quot;lost (new file, containers not copied)&quot;,
+  &quot;c2pa_manifest&quot;: &quot;lost&quot;,
+  &quot;exif_xmp&quot;: &quot;usually lost&quot;,
+  &quot;pixel_watermark&quot;: &quot;may survive, detector-dependent&quot;,
+  &quot;lsb_canary&quot;: &quot;lost if resized/shifted/recompressed; survives exact-pixel PNG&quot;
+ },
+ &quot;metadata_strip&quot;: {
+  &quot;fbmd_iptc&quot;: &quot;removed by a full metadata stripper (this repo stripper removes FBMD only)&quot;,
+  &quot;c2pa_manifest&quot;: &quot;removed by full stripper&quot;,
+  &quot;exif_xmp&quot;: &quot;removed by full stripper&quot;,
+  &quot;pixel_watermark&quot;: &quot;untouched&quot;,
+  &quot;lsb_canary&quot;: &quot;untouched&quot;
+ },
+ &quot;recompress_jpeg&quot;: {
+  &quot;fbmd_iptc&quot;: &quot;often dropped by re-encode&quot;,
+  &quot;c2pa_manifest&quot;: &quot;removed/invalid hard binding&quot;,
+  &quot;exif_xmp&quot;: &quot;pipeline-dependent&quot;,
+  &quot;pixel_watermark&quot;: &quot;may survive&quot;,
+  &quot;lsb_canary&quot;: &quot;destroyed&quot;
+ },
+ &quot;crop_third_half&quot;: {
+  &quot;fbmd_iptc&quot;: &quot;survives if container copied&quot;,
+  &quot;c2pa_manifest&quot;: &quot;hard binding invalid unless re-signed&quot;,
+  &quot;exif_xmp&quot;: &quot;survives if copied&quot;,
+  &quot;pixel_watermark&quot;: &quot;Reuters: Meta preview detector missed 55% of 40 cropped Muse images&quot;,
+  &quot;lsb_canary&quot;: &quot;destroyed (positions shift)&quot;
+ },
+ &quot;reupload_meta&quot;: {
+  &quot;fbmd_iptc&quot;: &quot;observed unchanged on re-upload (IPTC 2019; Brave 2026)&quot;,
+  &quot;c2pa_manifest&quot;: &quot;platform-dependent, often dropped&quot;,
+  &quot;exif_xmp&quot;: &quot;mostly removed, rights fields retained (IPTC 2019)&quot;,
+  &quot;pixel_watermark&quot;: &quot;unknown for ordinary photos&quot;,
+  &quot;lsb_canary&quot;: &quot;destroyed by recompression&quot;
+ }
+}</pre>
+<p>FBMD presence verifies nothing (unsigned). C2PA verifies only with
+valid signature + hard binding + trusted signer. Absence = unknown,
+not fake. Verdict: none.</p></body></html>

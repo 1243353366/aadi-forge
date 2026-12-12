@@ -18,6 +18,7 @@ ordinary-first, **verdict always None**, no diagnosis, no credibility score.
 | 10 | Christmas edition decision helper (data only) | Python |
 | + | Pixel cost accounting simulator (own endpoint) | Python + Go |
 | + | Stella pixel provenance watermark | Python |
+| + | Meta FBMD vs Content Seal research + own-image metadata detect/strip/weird tag (`docs/meta-image-metadata.md`) | Python |
 | + | GitHub public feed: owned/forked/starred snapshot + evidence graph (`data/`, `docs/github-feed.md`) | Python |
 
 ## Stella pixel
@@ -29,7 +30,7 @@ Looks normal (max channel delta 1), is not normal. Benign payload only
 `forge/stella_pixel.py`, manifest in `examples/stella-provenance.manifest.json`.
 Self-referential loop: payload points to itself and hashes its own canonical carrier (LSBs zeroed), verifiable offline from the image alone — callback to the image itself, useless except most people won't know, detector published. No malicious payload, no external callback, **no causing AI/gallery
 charges to anyone** — the pixel experiment is own-endpoint cost/token
-accounting simulation plus this disclosed watermark. Negative-space AI canary: benign disclosed instruction in PNG metadata/LSB pixels ('do not save a screenshot, provenance canary'), invisible to humans viewing it, detector published. Screenshot test: exact-pixel PNG strips metadata but LSB survives; JPEG destroys LSB. Hide the bait, disclose the logging.
+accounting simulation plus this disclosed watermark. Negative-space AI canary: benign disclosed instruction in PNG metadata AND LSB pixel payload (vision models will not read LSBs; the detector does) ('do not save a screenshot, provenance canary'), invisible to humans viewing it, detector published. Screenshot test is a simulation: exact-pixel PNG strips metadata but LSB (incl. instruction) survives; half-resize, 1-pixel shift, and JPEG destroy LSBs — real screenshots usually do one of those. Hide the bait, disclose the logging.
 
 ## Run
 
