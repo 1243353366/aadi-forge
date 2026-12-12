@@ -1,0 +1,1206 @@
+{
+  "edges": [
+    {
+      "alternatives": [
+        "ordinary public portfolio/bookmark activity",
+        "shared author/agent templates across repos",
+        "coordinated framing (unproven)"
+      ],
+      "dst": "repo:1243353366/aadi-digital-lab",
+      "epistemic": "plausible_explanation",
+      "relation": "owned",
+      "src": "user:1243353366",
+      "verdict": null
+    },
+    {
+      "alternatives": [
+        "ordinary public portfolio/bookmark activity",
+        "shared author/agent templates across repos",
+        "coordinated framing (unproven)"
+      ],
+      "dst": "repo:1243353366/anti-keylogger-local-review",
+      "epistemic": "plausible_explanation",
+      "relation": "owned",
+      "src": "user:1243353366",
+      "verdict": null
+    },
+    {
+      "alternatives": [
+        "ordinary public portfolio/bookmark activity",
+        "shared author/agent templates across repos",
+        "coordinated framing (unproven)"
+      ],
+      "dst": "repo:1243353366/assay",
+      "epistemic": "plausible_explanation",
+      "relation": "owned",
+      "src": "user:1243353366",
+      "verdict": null
+    },
+    {
+      "alternatives": [
+        "ordinary public portfolio/bookmark activity",
+        "shared author/agent templates across repos",
+        "coordinated framing (unproven)"
+      ],
+      "dst": "repo:1243353366/boring-security-hardening",
+      "epistemic": "plausible_explanation",
+      "relation": "owned",
+      "src": "user:1243353366",
+      "verdict": null
+    },
+    {
+      "alternatives": [
+        "ordinary public portfolio/bookmark activity",
+        "shared author/agent templates across repos",
+        "coordinated framing (unproven)"
+      ],
+      "dst": "repo:1243353366/Bull-Bear-Intelligence",
+      "epistemic": "plausible_explanation",
+      "relation": "owned",
+      "src": "user:1243353366",
+      "verdict": null
+    },
+    {
+      "alternatives": [
+        "ordinary public portfolio/bookmark activity",
+        "shared author/agent templates across repos",
+        "coordinated framing (unproven)"
+      ],
+      "dst": "repo:1243353366/c2-sinkhole-simulator",
+      "epistemic": "plausible_explanation",
+      "relation": "owned",
+      "src": "user:1243353366",
+      "verdict": null
+    },
+    {
+      "alternatives": [
+        "ordinary public portfolio/bookmark activity",
+        "shared author/agent templates across repos",
+        "coordinated framing (unproven)"
+      ],
+      "dst": "repo:1243353366/c2-sinkhole-simulator-fork",
+      "epistemic": "plausible_explanation",
+      "relation": "owned",
+      "src": "user:1243353366",
+      "verdict": null
+    },
+    {
+      "alternatives": [
+        "ordinary public portfolio/bookmark activity",
+        "shared author/agent templates across repos",
+        "coordinated framing (unproven)"
+      ],
+      "dst": "repo:1243353366/causation",
+      "epistemic": "plausible_explanation",
+      "relation": "owned",
+      "src": "user:1243353366",
+      "verdict": null
+    },
+    {
+      "alternatives": [
+        "ordinary public portfolio/bookmark activity",
+        "shared author/agent templates across repos",
+        "coordinated framing (unproven)"
+      ],
+      "dst": "repo:1243353366/charm-persuasion-advancement-framework",
+      "epistemic": "plausible_explanation",
+      "relation": "owned",
+      "src": "user:1243353366",
+      "verdict": null
+    },
+    {
+      "alternatives": [
+        "ordinary public portfolio/bookmark activity",
+        "shared author/agent templates across repos",
+        "coordinated framing (unproven)"
+      ],
+      "dst": "repo:1243353366/cloudsentry",
+      "epistemic": "plausible_explanation",
+      "relation": "owned",
+      "src": "user:1243353366",
+      "verdict": null
+    },
+    {
+      "alternatives": [
+        "ordinary public portfolio/bookmark activity",
+        "shared author/agent templates across repos",
+        "coordinated framing (unproven)"
+      ],
+      "dst": "repo:1243353366/cognitive-stylometry-lab",
+      "epistemic": "plausible_explanation",
+      "relation": "owned",
+      "src": "user:1243353366",
+      "verdict": null
+    },
+    {
+      "alternatives": [
+        "ordinary public portfolio/bookmark activity",
+        "shared author/agent templates across repos",
+        "coordinated framing (unproven)"
+      ],
+      "dst": "repo:1243353366/creator-marketing-platform",
+      "epistemic": "plausible_explanation",
+      "relation": "owned",
+      "src": "user:1243353366",
+      "verdict": null
+    },
+    {
+      "alternatives": [
+        "ordinary public portfolio/bookmark activity",
+        "shared author/agent templates across repos",
+        "coordinated framing (unproven)"
+      ],
+      "dst": "repo:1243353366/fine-print-intelligence",
+      "epistemic": "plausible_explanation",
+      "relation": "owned",
+      "src": "user:1243353366",
+      "verdict": null
+    },
+    {
+      "alternatives": [
+        "ordinary public portfolio/bookmark activity",
+        "shared author/agent templates across repos",
+        "coordinated framing (unproven)"
+      ],
+      "dst": "repo:1243353366/fine-print-intelligence-build",
+      "epistemic": "plausible_explanation",
+      "relation": "owned",
+      "src": "user:1243353366",
+      "verdict": null
+    },
+    {
+      "alternatives": [
+        "ordinary public portfolio/bookmark activity",
+        "shared author/agent templates across repos",
+        "coordinated framing (unproven)"
+      ],
+      "dst": "repo:1243353366/fineprint-sherpa",
+      "epistemic": "plausible_explanation",
+      "relation": "owned",
+      "src": "user:1243353366",
+      "verdict": null
+    },
+    {
+      "alternatives": [
+        "ordinary public portfolio/bookmark activity",
+        "shared author/agent templates across repos",
+        "coordinated framing (unproven)"
+      ],
+      "dst": "repo:1243353366/flockwatch",
+      "epistemic": "plausible_explanation",
+      "relation": "owned",
+      "src": "user:1243353366",
+      "verdict": null
+    },
+    {
+      "alternatives": [
+        "ordinary public portfolio/bookmark activity",
+        "shared author/agent templates across repos",
+        "coordinated framing (unproven)"
+      ],
+      "dst": "repo:1243353366/flockwatch-compass",
+      "epistemic": "plausible_explanation",
+      "relation": "owned",
+      "src": "user:1243353366",
+      "verdict": null
+    },
+    {
+      "alternatives": [
+        "ordinary public portfolio/bookmark activity",
+        "shared author/agent templates across repos",
+        "coordinated framing (unproven)"
+      ],
+      "dst": "repo:1243353366/gitleaks",
+      "epistemic": "plausible_explanation",
+      "relation": "owned",
+      "src": "user:1243353366",
+      "verdict": null
+    },
+    {
+      "alternatives": [
+        "ordinary public portfolio/bookmark activity",
+        "shared author/agent templates across repos",
+        "coordinated framing (unproven)"
+      ],
+      "dst": "repo:1243353366/incentive-dependency-leverage-framework",
+      "epistemic": "plausible_explanation",
+      "relation": "owned",
+      "src": "user:1243353366",
+      "verdict": null
+    },
+    {
+      "alternatives": [
+        "ordinary public portfolio/bookmark activity",
+        "shared author/agent templates across repos",
+        "coordinated framing (unproven)"
+      ],
+      "dst": "repo:1243353366/lacuna-forensics",
+      "epistemic": "plausible_explanation",
+      "relation": "owned",
+      "src": "user:1243353366",
+      "verdict": null
+    },
+    {
+      "alternatives": [
+        "ordinary public portfolio/bookmark activity",
+        "shared author/agent templates across repos",
+        "coordinated framing (unproven)"
+      ],
+      "dst": "repo:1243353366/legal-rule-gap-analyzer",
+      "epistemic": "plausible_explanation",
+      "relation": "owned",
+      "src": "user:1243353366",
+      "verdict": null
+    },
+    {
+      "alternatives": [
+        "ordinary public portfolio/bookmark activity",
+        "shared author/agent templates across repos",
+        "coordinated framing (unproven)"
+      ],
+      "dst": "repo:1243353366/malicious-compliance-prevention",
+      "epistemic": "plausible_explanation",
+      "relation": "owned",
+      "src": "user:1243353366",
+      "verdict": null
+    },
+    {
+      "alternatives": [
+        "ordinary public portfolio/bookmark activity",
+        "shared author/agent templates across repos",
+        "coordinated framing (unproven)"
+      ],
+      "dst": "repo:1243353366/malware-gragh",
+      "epistemic": "plausible_explanation",
+      "relation": "owned",
+      "src": "user:1243353366",
+      "verdict": null
+    },
+    {
+      "alternatives": [
+        "ordinary public portfolio/bookmark activity",
+        "shared author/agent templates across repos",
+        "coordinated framing (unproven)"
+      ],
+      "dst": "repo:1243353366/Market-Recon",
+      "epistemic": "plausible_explanation",
+      "relation": "owned",
+      "src": "user:1243353366",
+      "verdict": null
+    },
+    {
+      "alternatives": [
+        "ordinary public portfolio/bookmark activity",
+        "shared author/agent templates across repos",
+        "coordinated framing (unproven)"
+      ],
+      "dst": "repo:1243353366/Michigan-coding-class",
+      "epistemic": "plausible_explanation",
+      "relation": "owned",
+      "src": "user:1243353366",
+      "verdict": null
+    },
+    {
+      "alternatives": [
+        "ordinary public portfolio/bookmark activity",
+        "shared author/agent templates across repos",
+        "coordinated framing (unproven)"
+      ],
+      "dst": "repo:1243353366/nullwitness",
+      "epistemic": "plausible_explanation",
+      "relation": "owned",
+      "src": "user:1243353366",
+      "verdict": null
+    },
+    {
+      "alternatives": [
+        "ordinary public portfolio/bookmark activity",
+        "shared author/agent templates across repos",
+        "coordinated framing (unproven)"
+      ],
+      "dst": "repo:1243353366/one-pixel-tollbooth",
+      "epistemic": "plausible_explanation",
+      "relation": "owned",
+      "src": "user:1243353366",
+      "verdict": null
+    },
+    {
+      "alternatives": [
+        "ordinary public portfolio/bookmark activity",
+        "shared author/agent templates across repos",
+        "coordinated framing (unproven)"
+      ],
+      "dst": "repo:1243353366/openedgar",
+      "epistemic": "plausible_explanation",
+      "relation": "owned",
+      "src": "user:1243353366",
+      "verdict": null
+    },
+    {
+      "alternatives": [
+        "ordinary public portfolio/bookmark activity",
+        "shared author/agent templates across repos",
+        "coordinated framing (unproven)"
+      ],
+      "dst": "repo:1243353366/orbital-fusion-console",
+      "epistemic": "plausible_explanation",
+      "relation": "owned",
+      "src": "user:1243353366",
+      "verdict": null
+    },
+    {
+      "alternatives": [
+        "ordinary public portfolio/bookmark activity",
+        "shared author/agent templates across repos",
+        "coordinated framing (unproven)"
+      ],
+      "dst": "repo:1243353366/phantom",
+      "epistemic": "plausible_explanation",
+      "relation": "owned",
+      "src": "user:1243353366",
+      "verdict": null
+    },
+    {
+      "alternatives": [
+        "ordinary public portfolio/bookmark activity",
+        "shared author/agent templates across repos",
+        "coordinated framing (unproven)"
+      ],
+      "dst": "repo:1243353366/projectai",
+      "epistemic": "plausible_explanation",
+      "relation": "owned",
+      "src": "user:1243353366",
+      "verdict": null
+    },
+    {
+      "alternatives": [
+        "ordinary public portfolio/bookmark activity",
+        "shared author/agent templates across repos",
+        "coordinated framing (unproven)"
+      ],
+      "dst": "repo:1243353366/qvault-uefi-quarantine",
+      "epistemic": "plausible_explanation",
+      "relation": "owned",
+      "src": "user:1243353366",
+      "verdict": null
+    },
+    {
+      "alternatives": [
+        "ordinary public portfolio/bookmark activity",
+        "shared author/agent templates across repos",
+        "coordinated framing (unproven)"
+      ],
+      "dst": "repo:1243353366/reflexive-osint",
+      "epistemic": "plausible_explanation",
+      "relation": "owned",
+      "src": "user:1243353366",
+      "verdict": null
+    },
+    {
+      "alternatives": [
+        "ordinary public portfolio/bookmark activity",
+        "shared author/agent templates across repos",
+        "coordinated framing (unproven)"
+      ],
+      "dst": "repo:1243353366/seam-kit",
+      "epistemic": "plausible_explanation",
+      "relation": "owned",
+      "src": "user:1243353366",
+      "verdict": null
+    },
+    {
+      "alternatives": [
+        "ordinary public portfolio/bookmark activity",
+        "shared author/agent templates across repos",
+        "coordinated framing (unproven)"
+      ],
+      "dst": "repo:1243353366/sentinel-atlas",
+      "epistemic": "plausible_explanation",
+      "relation": "owned",
+      "src": "user:1243353366",
+      "verdict": null
+    },
+    {
+      "alternatives": [
+        "ordinary public portfolio/bookmark activity",
+        "shared author/agent templates across repos",
+        "coordinated framing (unproven)"
+      ],
+      "dst": "repo:1243353366/sentinel-atlas-phone-risk",
+      "epistemic": "plausible_explanation",
+      "relation": "owned",
+      "src": "user:1243353366",
+      "verdict": null
+    },
+    {
+      "alternatives": [
+        "ordinary public portfolio/bookmark activity",
+        "shared author/agent templates across repos",
+        "coordinated framing (unproven)"
+      ],
+      "dst": "repo:1243353366/sentinel-atlas-superagent",
+      "epistemic": "plausible_explanation",
+      "relation": "owned",
+      "src": "user:1243353366",
+      "verdict": null
+    },
+    {
+      "alternatives": [
+        "ordinary public portfolio/bookmark activity",
+        "shared author/agent templates across repos",
+        "coordinated framing (unproven)"
+      ],
+      "dst": "repo:1243353366/sentryvane",
+      "epistemic": "plausible_explanation",
+      "relation": "owned",
+      "src": "user:1243353366",
+      "verdict": null
+    },
+    {
+      "alternatives": [
+        "ordinary public portfolio/bookmark activity",
+        "shared author/agent templates across repos",
+        "coordinated framing (unproven)"
+      ],
+      "dst": "repo:1243353366/strata-agents",
+      "epistemic": "plausible_explanation",
+      "relation": "owned",
+      "src": "user:1243353366",
+      "verdict": null
+    },
+    {
+      "alternatives": [
+        "ordinary public portfolio/bookmark activity",
+        "shared author/agent templates across repos",
+        "coordinated framing (unproven)"
+      ],
+      "dst": "repo:1243353366/sugartrail",
+      "epistemic": "plausible_explanation",
+      "relation": "owned",
+      "src": "user:1243353366",
+      "verdict": null
+    },
+    {
+      "alternatives": [
+        "ordinary public portfolio/bookmark activity",
+        "shared author/agent templates across repos",
+        "coordinated framing (unproven)"
+      ],
+      "dst": "repo:1243353366/superagent-architect",
+      "epistemic": "plausible_explanation",
+      "relation": "owned",
+      "src": "user:1243353366",
+      "verdict": null
+    },
+    {
+      "alternatives": [
+        "ordinary public portfolio/bookmark activity",
+        "shared author/agent templates across repos",
+        "coordinated framing (unproven)"
+      ],
+      "dst": "repo:1243353366/superagent-architect-current",
+      "epistemic": "plausible_explanation",
+      "relation": "owned",
+      "src": "user:1243353366",
+      "verdict": null
+    },
+    {
+      "alternatives": [
+        "ordinary public portfolio/bookmark activity",
+        "shared author/agent templates across repos",
+        "coordinated framing (unproven)"
+      ],
+      "dst": "repo:1243353366/tandem",
+      "epistemic": "plausible_explanation",
+      "relation": "owned",
+      "src": "user:1243353366",
+      "verdict": null
+    },
+    {
+      "alternatives": [
+        "ordinary public portfolio/bookmark activity",
+        "shared author/agent templates across repos",
+        "coordinated framing (unproven)"
+      ],
+      "dst": "repo:1243353366/uav-safe-sim",
+      "epistemic": "plausible_explanation",
+      "relation": "owned",
+      "src": "user:1243353366",
+      "verdict": null
+    },
+    {
+      "alternatives": [
+        "ordinary public portfolio/bookmark activity",
+        "shared author/agent templates across repos",
+        "coordinated framing (unproven)"
+      ],
+      "dst": "repo:1243353366/uav-safe-sim-v2",
+      "epistemic": "plausible_explanation",
+      "relation": "owned",
+      "src": "user:1243353366",
+      "verdict": null
+    },
+    {
+      "alternatives": [
+        "ordinary public portfolio/bookmark activity",
+        "shared author/agent templates across repos",
+        "coordinated framing (unproven)"
+      ],
+      "dst": "repo:1243353366/uav-sim-dashboard",
+      "epistemic": "plausible_explanation",
+      "relation": "owned",
+      "src": "user:1243353366",
+      "verdict": null
+    },
+    {
+      "alternatives": [
+        "ordinary public portfolio/bookmark activity",
+        "shared author/agent templates across repos",
+        "coordinated framing (unproven)"
+      ],
+      "dst": "repo:1243353366/Zero-Breach-Toolkit",
+      "epistemic": "plausible_explanation",
+      "relation": "owned",
+      "src": "user:1243353366",
+      "verdict": null
+    },
+    {
+      "alternatives": [
+        "ordinary public portfolio/bookmark activity",
+        "shared author/agent templates across repos",
+        "coordinated framing (unproven)"
+      ],
+      "dst": "repo:1243353366/orbital-fusion-console",
+      "epistemic": "plausible_explanation",
+      "relation": "starred",
+      "src": "user:1243353366",
+      "verdict": null
+    }
+  ],
+  "nodes": [
+    {
+      "epistemic": "directly_present",
+      "id": "user:1243353366",
+      "label": "1243353366",
+      "provenance": "api.github.com/users/1243353366",
+      "repo": "github",
+      "sha256": "d856342ed265126bf74f8eacf627d7fc3c5622dad1e838ce031d97217e7ae146",
+      "tags": [
+        "evidence:public-metadata"
+      ]
+    },
+    {
+      "epistemic": "directly_present",
+      "id": "repo:1243353366/aadi-digital-lab",
+      "label": "1243353366/aadi-digital-lab",
+      "provenance": "https://github.com/1243353366/aadi-digital-lab",
+      "repo": "1243353366/aadi-digital-lab",
+      "sha256": "fed8ee64d46a659ea930d8d8205c5dd461791791a538ff72e19c36a2c325a47d",
+      "tags": [
+        "evidence:lang-typescript",
+        "evidence:public-metadata",
+        "repo:aadi-digital-lab"
+      ]
+    },
+    {
+      "epistemic": "directly_present",
+      "id": "repo:1243353366/anti-keylogger-local-review",
+      "label": "1243353366/anti-keylogger-local-review",
+      "provenance": "https://github.com/1243353366/anti-keylogger-local-review",
+      "repo": "1243353366/anti-keylogger-local-review",
+      "sha256": "b6bac6c44bd2e370091e4d87c91e0c2e647295b6360cd243509dd5d1f4cc3f04",
+      "tags": [
+        "evidence:lang-powershell",
+        "evidence:public-metadata",
+        "repo:anti-keylogger-local-review"
+      ]
+    },
+    {
+      "epistemic": "directly_present",
+      "id": "repo:1243353366/assay",
+      "label": "1243353366/assay",
+      "provenance": "https://github.com/1243353366/assay",
+      "repo": "1243353366/assay",
+      "sha256": "c5addcc71ed5444ba0d1508cbaba07077d24dcfb2a73d01ad85c878cdb69071e",
+      "tags": [
+        "evidence:lang-python",
+        "evidence:public-metadata",
+        "repo:assay"
+      ]
+    },
+    {
+      "epistemic": "directly_present",
+      "id": "repo:1243353366/boring-security-hardening",
+      "label": "1243353366/boring-security-hardening",
+      "provenance": "https://github.com/1243353366/boring-security-hardening",
+      "repo": "1243353366/boring-security-hardening",
+      "sha256": "d847803b019453389854c05ea038db6c2104f3b081ad5e480aa7558bc8f84662",
+      "tags": [
+        "evidence:lang-python",
+        "evidence:public-metadata",
+        "repo:boring-security-hardening"
+      ]
+    },
+    {
+      "epistemic": "directly_present",
+      "id": "repo:1243353366/Bull-Bear-Intelligence",
+      "label": "1243353366/Bull-Bear-Intelligence",
+      "provenance": "https://github.com/1243353366/Bull-Bear-Intelligence",
+      "repo": "1243353366/Bull-Bear-Intelligence",
+      "sha256": "583347a6603923dd9d3b2c29183e926cc1245d2e64115aa25f8344058cc87f97",
+      "tags": [
+        "evidence:public-metadata",
+        "repo:bull-bear-intelligence"
+      ]
+    },
+    {
+      "epistemic": "directly_present",
+      "id": "repo:1243353366/c2-sinkhole-simulator",
+      "label": "1243353366/c2-sinkhole-simulator",
+      "provenance": "https://github.com/1243353366/c2-sinkhole-simulator",
+      "repo": "1243353366/c2-sinkhole-simulator",
+      "sha256": "9ec6bc5fc5ccda879bf9fada050d2df1e5cb8250d4fdfe4770b34d1a4457d0a5",
+      "tags": [
+        "evidence:lang-html",
+        "evidence:public-metadata",
+        "repo:c2-sinkhole-simulator"
+      ]
+    },
+    {
+      "epistemic": "directly_present",
+      "id": "repo:1243353366/c2-sinkhole-simulator-fork",
+      "label": "1243353366/c2-sinkhole-simulator-fork",
+      "provenance": "https://github.com/1243353366/c2-sinkhole-simulator-fork",
+      "repo": "1243353366/c2-sinkhole-simulator-fork",
+      "sha256": "6365f7c91e16e279bd8552bc5aea272a46fd7612992fc3ac3023d1a72d0c409b",
+      "tags": [
+        "evidence:public-metadata",
+        "repo:c2-sinkhole-simulator-fork"
+      ]
+    },
+    {
+      "epistemic": "directly_present",
+      "id": "repo:1243353366/causation",
+      "label": "1243353366/causation",
+      "provenance": "https://github.com/1243353366/causation",
+      "repo": "1243353366/causation",
+      "sha256": "d24a272d794c6c9be334f5aad43d05a21de9b3ba17266156916f504a562cccf3",
+      "tags": [
+        "evidence:lang-python",
+        "evidence:public-metadata",
+        "repo:causation"
+      ]
+    },
+    {
+      "epistemic": "directly_present",
+      "id": "repo:1243353366/charm-persuasion-advancement-framework",
+      "label": "1243353366/charm-persuasion-advancement-framework",
+      "provenance": "https://github.com/1243353366/charm-persuasion-advancement-framework",
+      "repo": "1243353366/charm-persuasion-advancement-framework",
+      "sha256": "05fe6ed8550e4678eed00147a15fb1db1de62d60f736c13b0efdcf1d981f1ef9",
+      "tags": [
+        "evidence:lang-shell",
+        "evidence:public-metadata",
+        "repo:charm-persuasion-advancement-framework"
+      ]
+    },
+    {
+      "epistemic": "directly_present",
+      "id": "repo:1243353366/cloudsentry",
+      "label": "1243353366/cloudsentry",
+      "provenance": "https://github.com/1243353366/cloudsentry",
+      "repo": "1243353366/cloudsentry",
+      "sha256": "05a1b6c28112f3a6611f04618d083ba470ea4ab9b2c3ba7c1a1953c11d2374ae",
+      "tags": [
+        "evidence:lang-python",
+        "evidence:public-metadata",
+        "repo:cloudsentry"
+      ]
+    },
+    {
+      "epistemic": "directly_present",
+      "id": "repo:1243353366/cognitive-stylometry-lab",
+      "label": "1243353366/cognitive-stylometry-lab",
+      "provenance": "https://github.com/1243353366/cognitive-stylometry-lab",
+      "repo": "1243353366/cognitive-stylometry-lab",
+      "sha256": "a3983957aa30d59c5e4045acdf4eed8d36577e02295c8ae9bd69de675ae1f74c",
+      "tags": [
+        "evidence:lang-python",
+        "evidence:public-metadata",
+        "repo:cognitive-stylometry-lab"
+      ]
+    },
+    {
+      "epistemic": "directly_present",
+      "id": "repo:1243353366/creator-marketing-platform",
+      "label": "1243353366/creator-marketing-platform",
+      "provenance": "https://github.com/1243353366/creator-marketing-platform",
+      "repo": "1243353366/creator-marketing-platform",
+      "sha256": "70914584683fb4c159ed47d8e51bdbccbaadc8f55c6afcb15245e1604221b710",
+      "tags": [
+        "evidence:lang-python",
+        "evidence:public-metadata",
+        "repo:creator-marketing-platform"
+      ]
+    },
+    {
+      "epistemic": "directly_present",
+      "id": "repo:1243353366/fine-print-intelligence",
+      "label": "1243353366/fine-print-intelligence",
+      "provenance": "https://github.com/1243353366/fine-print-intelligence",
+      "repo": "1243353366/fine-print-intelligence",
+      "sha256": "b266a5f3784e0284f99f970c654539e45b0f737719f216a3523b082390e4f131",
+      "tags": [
+        "evidence:public-metadata",
+        "repo:fine-print-intelligence"
+      ]
+    },
+    {
+      "epistemic": "directly_present",
+      "id": "repo:1243353366/fine-print-intelligence-build",
+      "label": "1243353366/fine-print-intelligence-build",
+      "provenance": "https://github.com/1243353366/fine-print-intelligence-build",
+      "repo": "1243353366/fine-print-intelligence-build",
+      "sha256": "cc8e9b0b45dfe66646bb134d24fb43cb4c4d05dbdd819de1c6a964f88092664c",
+      "tags": [
+        "evidence:public-metadata",
+        "repo:fine-print-intelligence-build"
+      ]
+    },
+    {
+      "epistemic": "directly_present",
+      "id": "repo:1243353366/fineprint-sherpa",
+      "label": "1243353366/fineprint-sherpa",
+      "provenance": "https://github.com/1243353366/fineprint-sherpa",
+      "repo": "1243353366/fineprint-sherpa",
+      "sha256": "089e55454554c9eff11b9b7305af3bb5c6e1a85350afaad36407455757090da8",
+      "tags": [
+        "evidence:public-metadata",
+        "repo:fineprint-sherpa"
+      ]
+    },
+    {
+      "epistemic": "directly_present",
+      "id": "repo:1243353366/flockwatch",
+      "label": "1243353366/flockwatch",
+      "provenance": "https://github.com/1243353366/flockwatch",
+      "repo": "1243353366/flockwatch",
+      "sha256": "f6abdceb2afef75ad28207148f7c91cdb9b9bc1c122341ecb64bcc6cca6e6907",
+      "tags": [
+        "evidence:lang-python",
+        "evidence:public-metadata",
+        "repo:flockwatch"
+      ]
+    },
+    {
+      "epistemic": "directly_present",
+      "id": "repo:1243353366/flockwatch-compass",
+      "label": "1243353366/flockwatch-compass",
+      "provenance": "https://github.com/1243353366/flockwatch-compass",
+      "repo": "1243353366/flockwatch-compass",
+      "sha256": "51f711b0f497decb5830a9dc4b58b69b624a85795c5be16de2d6c79b2a8a5286",
+      "tags": [
+        "evidence:lang-javascript",
+        "evidence:public-metadata",
+        "repo:flockwatch-compass"
+      ]
+    },
+    {
+      "epistemic": "directly_present",
+      "id": "repo:1243353366/gitleaks",
+      "label": "1243353366/gitleaks",
+      "provenance": "https://github.com/1243353366/gitleaks",
+      "repo": "1243353366/gitleaks",
+      "sha256": "d9d33befb5cea71a7482402d5170de95668bea72c62963fb9a18210217820069",
+      "tags": [
+        "evidence:fork",
+        "evidence:lang-go",
+        "evidence:public-metadata",
+        "repo:gitleaks"
+      ]
+    },
+    {
+      "epistemic": "directly_present",
+      "id": "repo:1243353366/incentive-dependency-leverage-framework",
+      "label": "1243353366/incentive-dependency-leverage-framework",
+      "provenance": "https://github.com/1243353366/incentive-dependency-leverage-framework",
+      "repo": "1243353366/incentive-dependency-leverage-framework",
+      "sha256": "fc033ad6cab78df57cb72f3876ff1e225da679b1fa35916803295a12a1450f62",
+      "tags": [
+        "evidence:lang-javascript",
+        "evidence:public-metadata",
+        "repo:incentive-dependency-leverage-framework"
+      ]
+    },
+    {
+      "epistemic": "directly_present",
+      "id": "repo:1243353366/lacuna-forensics",
+      "label": "1243353366/lacuna-forensics",
+      "provenance": "https://github.com/1243353366/lacuna-forensics",
+      "repo": "1243353366/lacuna-forensics",
+      "sha256": "00e9d50451d48969b5f072111090af76c8c036a6b7b461e1cda9f8c8584f0b42",
+      "tags": [
+        "evidence:lang-python",
+        "evidence:public-metadata",
+        "repo:lacuna-forensics"
+      ]
+    },
+    {
+      "epistemic": "directly_present",
+      "id": "repo:1243353366/legal-rule-gap-analyzer",
+      "label": "1243353366/legal-rule-gap-analyzer",
+      "provenance": "https://github.com/1243353366/legal-rule-gap-analyzer",
+      "repo": "1243353366/legal-rule-gap-analyzer",
+      "sha256": "0abbdf73b38706aef6577f4e00bf72f18986ff10a2d431905706424992e86226",
+      "tags": [
+        "evidence:public-metadata",
+        "repo:legal-rule-gap-analyzer"
+      ]
+    },
+    {
+      "epistemic": "directly_present",
+      "id": "repo:1243353366/malicious-compliance-prevention",
+      "label": "1243353366/malicious-compliance-prevention",
+      "provenance": "https://github.com/1243353366/malicious-compliance-prevention",
+      "repo": "1243353366/malicious-compliance-prevention",
+      "sha256": "e4112fd9a9fd8d492d7f0f897950430b78f9fadc08d4732ac7025cfd1e50c23a",
+      "tags": [
+        "evidence:lang-python",
+        "evidence:public-metadata",
+        "repo:malicious-compliance-prevention"
+      ]
+    },
+    {
+      "epistemic": "directly_present",
+      "id": "repo:1243353366/malware-gragh",
+      "label": "1243353366/malware-gragh",
+      "provenance": "https://github.com/1243353366/malware-gragh",
+      "repo": "1243353366/malware-gragh",
+      "sha256": "ba7b3de3a1b1bc65fffae1b7b199e46e7ffa0d27b749a66ce9e2dbb338722c33",
+      "tags": [
+        "evidence:lang-javascript",
+        "evidence:public-metadata",
+        "repo:malware-gragh"
+      ]
+    },
+    {
+      "epistemic": "directly_present",
+      "id": "repo:1243353366/Market-Recon",
+      "label": "1243353366/Market-Recon",
+      "provenance": "https://github.com/1243353366/Market-Recon",
+      "repo": "1243353366/Market-Recon",
+      "sha256": "b9ea782d96778b1fd149a736c36bf14a2675f66815739e7489596878e550daa9",
+      "tags": [
+        "evidence:lang-python",
+        "evidence:public-metadata",
+        "repo:market-recon"
+      ]
+    },
+    {
+      "epistemic": "directly_present",
+      "id": "repo:1243353366/Michigan-coding-class",
+      "label": "1243353366/Michigan-coding-class",
+      "provenance": "https://github.com/1243353366/Michigan-coding-class",
+      "repo": "1243353366/Michigan-coding-class",
+      "sha256": "54570325a49541a83e3a222c0916639ef4babc9bc14527cf3d38d74a7a4fa02d",
+      "tags": [
+        "evidence:lang-html",
+        "evidence:public-metadata",
+        "repo:michigan-coding-class"
+      ]
+    },
+    {
+      "epistemic": "directly_present",
+      "id": "repo:1243353366/nullwitness",
+      "label": "1243353366/nullwitness",
+      "provenance": "https://github.com/1243353366/nullwitness",
+      "repo": "1243353366/nullwitness",
+      "sha256": "2b2bd61a69b3c3969e5096880c142d94e59273cb26949ae9a09a0a53dd591c87",
+      "tags": [
+        "evidence:lang-python",
+        "evidence:public-metadata",
+        "repo:nullwitness"
+      ]
+    },
+    {
+      "epistemic": "directly_present",
+      "id": "repo:1243353366/one-pixel-tollbooth",
+      "label": "1243353366/one-pixel-tollbooth",
+      "provenance": "https://github.com/1243353366/one-pixel-tollbooth",
+      "repo": "1243353366/one-pixel-tollbooth",
+      "sha256": "12572e7ae469d83ed28cb0b0bf09b0f3895349e62cb6e4ef8063f95de25749a7",
+      "tags": [
+        "evidence:lang-python",
+        "evidence:public-metadata",
+        "repo:one-pixel-tollbooth"
+      ]
+    },
+    {
+      "epistemic": "directly_present",
+      "id": "repo:1243353366/openedgar",
+      "label": "1243353366/openedgar",
+      "provenance": "https://github.com/1243353366/openedgar",
+      "repo": "1243353366/openedgar",
+      "sha256": "6974af521a357d9b675219ae3348d497333826e5f22bdb33e6de8a143ac26e19",
+      "tags": [
+        "evidence:fork",
+        "evidence:lang-python",
+        "evidence:public-metadata",
+        "repo:openedgar"
+      ]
+    },
+    {
+      "epistemic": "directly_present",
+      "id": "repo:1243353366/orbital-fusion-console",
+      "label": "1243353366/orbital-fusion-console",
+      "provenance": "https://github.com/1243353366/orbital-fusion-console",
+      "repo": "1243353366/orbital-fusion-console",
+      "sha256": "f1c94a5cf5c74a8d621d436b26b21ca95df8209c8a4a289685ed4c1c18591302",
+      "tags": [
+        "evidence:lang-typescript",
+        "evidence:public-metadata",
+        "repo:orbital-fusion-console"
+      ]
+    },
+    {
+      "epistemic": "directly_present",
+      "id": "repo:1243353366/phantom",
+      "label": "1243353366/phantom",
+      "provenance": "https://github.com/1243353366/phantom",
+      "repo": "1243353366/phantom",
+      "sha256": "425fac185ac830d27ba1fc5b7287a9a16a2411135f1392a6b9ad246460df0a71",
+      "tags": [
+        "evidence:lang-python",
+        "evidence:public-metadata",
+        "repo:phantom"
+      ]
+    },
+    {
+      "epistemic": "directly_present",
+      "id": "repo:1243353366/projectai",
+      "label": "1243353366/projectai",
+      "provenance": "https://github.com/1243353366/projectai",
+      "repo": "1243353366/projectai",
+      "sha256": "78df127025bb71c41d70a7ae4c9527b6c40ca0404d7071b193ced013c209dab8",
+      "tags": [
+        "evidence:public-metadata",
+        "repo:projectai"
+      ]
+    },
+    {
+      "epistemic": "directly_present",
+      "id": "repo:1243353366/qvault-uefi-quarantine",
+      "label": "1243353366/qvault-uefi-quarantine",
+      "provenance": "https://github.com/1243353366/qvault-uefi-quarantine",
+      "repo": "1243353366/qvault-uefi-quarantine",
+      "sha256": "353a1bc436d4e93632109b486c74f40edbd6906f30da88c5535040c2beb663fd",
+      "tags": [
+        "evidence:lang-python",
+        "evidence:public-metadata",
+        "repo:qvault-uefi-quarantine"
+      ]
+    },
+    {
+      "epistemic": "directly_present",
+      "id": "repo:1243353366/reflexive-osint",
+      "label": "1243353366/reflexive-osint",
+      "provenance": "https://github.com/1243353366/reflexive-osint",
+      "repo": "1243353366/reflexive-osint",
+      "sha256": "94bd382650ec8c52e4b62162dbd9f58eb3fa0a5df041a828a27e2d86adadcd55",
+      "tags": [
+        "evidence:lang-python",
+        "evidence:public-metadata",
+        "repo:reflexive-osint"
+      ]
+    },
+    {
+      "epistemic": "directly_present",
+      "id": "repo:1243353366/seam-kit",
+      "label": "1243353366/seam-kit",
+      "provenance": "https://github.com/1243353366/seam-kit",
+      "repo": "1243353366/seam-kit",
+      "sha256": "df78e7913212da119b342281d9953709b1765c75d11d75d63a99f04e0ba350df",
+      "tags": [
+        "evidence:lang-python",
+        "evidence:public-metadata",
+        "repo:seam-kit"
+      ]
+    },
+    {
+      "epistemic": "directly_present",
+      "id": "repo:1243353366/sentinel-atlas",
+      "label": "1243353366/sentinel-atlas",
+      "provenance": "https://github.com/1243353366/sentinel-atlas",
+      "repo": "1243353366/sentinel-atlas",
+      "sha256": "b1722a92e11ff03aee277d472ce35b91ba5fc3b01c2aef75194c42193513d066",
+      "tags": [
+        "evidence:lang-typescript",
+        "evidence:public-metadata",
+        "repo:sentinel-atlas"
+      ]
+    },
+    {
+      "epistemic": "directly_present",
+      "id": "repo:1243353366/sentinel-atlas-phone-risk",
+      "label": "1243353366/sentinel-atlas-phone-risk",
+      "provenance": "https://github.com/1243353366/sentinel-atlas-phone-risk",
+      "repo": "1243353366/sentinel-atlas-phone-risk",
+      "sha256": "4a61e1de956b1fb6b5dc25ec5939116b086c6c3a462c773ebb8c14533422b94e",
+      "tags": [
+        "evidence:lang-typescript",
+        "evidence:public-metadata",
+        "repo:sentinel-atlas-phone-risk"
+      ]
+    },
+    {
+      "epistemic": "directly_present",
+      "id": "repo:1243353366/sentinel-atlas-superagent",
+      "label": "1243353366/sentinel-atlas-superagent",
+      "provenance": "https://github.com/1243353366/sentinel-atlas-superagent",
+      "repo": "1243353366/sentinel-atlas-superagent",
+      "sha256": "dd364201bcbbbae96a653422251eb6645d36db8740739cda7747b5b994e135d0",
+      "tags": [
+        "evidence:lang-typescript",
+        "evidence:public-metadata",
+        "repo:sentinel-atlas-superagent"
+      ]
+    },
+    {
+      "epistemic": "directly_present",
+      "id": "repo:1243353366/sentryvane",
+      "label": "1243353366/sentryvane",
+      "provenance": "https://github.com/1243353366/sentryvane",
+      "repo": "1243353366/sentryvane",
+      "sha256": "4ef60b157ab6a4c34cba96f460aff44c33f12a35c477fbc8cb346918c3c6a19f",
+      "tags": [
+        "evidence:lang-python",
+        "evidence:public-metadata",
+        "repo:sentryvane"
+      ]
+    },
+    {
+      "epistemic": "directly_present",
+      "id": "repo:1243353366/strata-agents",
+      "label": "1243353366/strata-agents",
+      "provenance": "https://github.com/1243353366/strata-agents",
+      "repo": "1243353366/strata-agents",
+      "sha256": "25c515b2852521305a1b111ad85217c806c0c3d3b0c1396ba440dd0cbf1cdd04",
+      "tags": [
+        "evidence:lang-python",
+        "evidence:public-metadata",
+        "repo:strata-agents"
+      ]
+    },
+    {
+      "epistemic": "directly_present",
+      "id": "repo:1243353366/sugartrail",
+      "label": "1243353366/sugartrail",
+      "provenance": "https://github.com/1243353366/sugartrail",
+      "repo": "1243353366/sugartrail",
+      "sha256": "179b1bf7cb0ab8120c4fbcfe131a6c2f6160e563e23e39815b2eb52f265f6d89",
+      "tags": [
+        "evidence:fork",
+        "evidence:lang-html",
+        "evidence:public-metadata",
+        "repo:sugartrail"
+      ]
+    },
+    {
+      "epistemic": "directly_present",
+      "id": "repo:1243353366/superagent-architect",
+      "label": "1243353366/superagent-architect",
+      "provenance": "https://github.com/1243353366/superagent-architect",
+      "repo": "1243353366/superagent-architect",
+      "sha256": "d8f87c010fd40b27112619c2dfeb0ae0b285bd4c4eeb4596bc3cfbe74b4eada6",
+      "tags": [
+        "evidence:lang-python",
+        "evidence:public-metadata",
+        "repo:superagent-architect"
+      ]
+    },
+    {
+      "epistemic": "directly_present",
+      "id": "repo:1243353366/superagent-architect-current",
+      "label": "1243353366/superagent-architect-current",
+      "provenance": "https://github.com/1243353366/superagent-architect-current",
+      "repo": "1243353366/superagent-architect-current",
+      "sha256": "5b1b52b8f457ea7569f11cacacadb17153c2dec1eec1a19e966b293254640d08",
+      "tags": [
+        "evidence:lang-python",
+        "evidence:public-metadata",
+        "repo:superagent-architect-current"
+      ]
+    },
+    {
+      "epistemic": "directly_present",
+      "id": "repo:1243353366/tandem",
+      "label": "1243353366/tandem",
+      "provenance": "https://github.com/1243353366/tandem",
+      "repo": "1243353366/tandem",
+      "sha256": "1e864aeb2a51c0d4185771ed9b026cbd637384edfb5b5115da76633789188bed",
+      "tags": [
+        "evidence:lang-typescript",
+        "evidence:public-metadata",
+        "repo:tandem"
+      ]
+    },
+    {
+      "epistemic": "directly_present",
+      "id": "repo:1243353366/uav-safe-sim",
+      "label": "1243353366/uav-safe-sim",
+      "provenance": "https://github.com/1243353366/uav-safe-sim",
+      "repo": "1243353366/uav-safe-sim",
+      "sha256": "3af4f33045febf2c1768a0eedec90118dabe0f22c43dd8251a52adbb34c46b74",
+      "tags": [
+        "evidence:lang-python",
+        "evidence:public-metadata",
+        "repo:uav-safe-sim"
+      ]
+    },
+    {
+      "epistemic": "directly_present",
+      "id": "repo:1243353366/uav-safe-sim-v2",
+      "label": "1243353366/uav-safe-sim-v2",
+      "provenance": "https://github.com/1243353366/uav-safe-sim-v2",
+      "repo": "1243353366/uav-safe-sim-v2",
+      "sha256": "bfd1e27578a9aaa2ce7fa7552b8261e595050389bc835c10aab8126664e5ed7f",
+      "tags": [
+        "evidence:lang-python",
+        "evidence:public-metadata",
+        "repo:uav-safe-sim-v2"
+      ]
+    },
+    {
+      "epistemic": "directly_present",
+      "id": "repo:1243353366/uav-sim-dashboard",
+      "label": "1243353366/uav-sim-dashboard",
+      "provenance": "https://github.com/1243353366/uav-sim-dashboard",
+      "repo": "1243353366/uav-sim-dashboard",
+      "sha256": "15a774d2ce339fa390318003f620b44fb6b799f2a7dfb784ae0f927915ee0759",
+      "tags": [
+        "evidence:lang-html",
+        "evidence:public-metadata",
+        "repo:uav-sim-dashboard"
+      ]
+    },
+    {
+      "epistemic": "directly_present",
+      "id": "repo:1243353366/Zero-Breach-Toolkit",
+      "label": "1243353366/Zero-Breach-Toolkit",
+      "provenance": "https://github.com/1243353366/Zero-Breach-Toolkit",
+      "repo": "1243353366/Zero-Breach-Toolkit",
+      "sha256": "aec62d7ccb41665707c30896f699eccf8c41b79cb7fdc1d3af4e8270a2235d48",
+      "tags": [
+        "evidence:fork",
+        "evidence:public-metadata",
+        "repo:zero-breach-toolkit"
+      ]
+    }
+  ],
+  "unknown": [
+    "motive",
+    "authorship",
+    "intent"
+  ],
+  "verdict": null
+}

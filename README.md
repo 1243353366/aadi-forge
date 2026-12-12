@@ -1,0 +1,47 @@
+# Aadi Forge
+
+One repo, ten ideas, three languages. Build angry, bounded: every module
+keeps observed / inferred / unknown separate, competing explanations
+ordinary-first, **verdict always None**, no diagnosis, no credibility score.
+
+| # | Module | Language |
+|---|--------|----------|
+| 1 | Cross-repo evidence graph (`idl:`/`seam:`/`mcp:` tags, SHA-256 provenance) | Python |
+| 2 | Grievance archive simulator (synthetic only) | Python |
+| 3 | Seam spotter (letter vs ethics, form/substance) | Python + Rust |
+| 4 | Chimera self-flag calibration fix (temperature scaling) | Python |
+| 5 | Canary aggregate sensor (counts only) | Python + Go |
+| 6 | Stylometry extremes simulator (synthetic, no score) | Python |
+| 7 | Breadcrumb provenance booster (redacted) | Python |
+| 8 | Prosocial single-file family (own-machine, consent) | Python |
+| 9 | Fiction/myth emotion naming (mirror ≠ confession) | Python |
+| 10 | Christmas edition decision helper (data only) | Python |
+| + | Pixel cost accounting simulator (own endpoint) | Python + Go |
+| + | Stella pixel provenance watermark | Python |
+| + | GitHub public feed: owned/forked/starred snapshot + evidence graph (`data/`, `docs/github-feed.md`) | Python |
+
+## Stella pixel
+
+`examples/stella-provenance.png` — Aadi's uploaded Stella photo converted
+to PNG, disclosed forgeable LSB canary/checksum watermark (unkeyed, not proof of origin) embedded in the pixels.
+Looks normal (max channel delta 1), is not normal. Benign payload only
+(session tag, date, disclosure), extraction detector in
+`forge/stella_pixel.py`, manifest in `examples/stella-provenance.manifest.json`.
+Self-referential loop: payload points to itself and hashes its own canonical carrier (LSBs zeroed), verifiable offline from the image alone — callback to the image itself, useless except most people won't know, detector published. No malicious payload, no external callback, **no causing AI/gallery
+charges to anyone** — the pixel experiment is own-endpoint cost/token
+accounting simulation plus this disclosed watermark. Negative-space AI canary: benign disclosed instruction in PNG metadata/LSB pixels ('do not save a screenshot, provenance canary'), invisible to humans viewing it, detector published. Screenshot test: exact-pixel PNG strips metadata but LSB survives; JPEG destroys LSB. Hide the bait, disclose the logging.
+
+## Run
+
+```sh
+python3 -m forge.cli demo
+python3 -m unittest discover -s tests -v
+go test ./...        # in go/ — UNTESTED here, no Go toolchain in env
+cargo test           # in rust/ — UNTESTED here, no Rust toolchain in env
+```
+
+Python is stdlib-only (Pillow was used once, offline, to convert the
+uploaded JPG; the PNG codec/embed/extract is pure stdlib).
+Go and Rust are stdlib/zero-dependency. See `docs/validation.md` for
+honest tested/UNTESTED status. Not legal advice. Synthetic data is
+labelled synthetic. Tag identifies a session, never a person.
