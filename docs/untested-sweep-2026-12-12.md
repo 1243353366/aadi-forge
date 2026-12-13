@@ -78,3 +78,24 @@ Bottom line: phrase/lexicon detectors detect surface form, not
 intent or presence. Structural detectors near-perfect on spec.
 
 Reproducible: `evaluation/fpfn_eval.py` + `evaluation/fpfn-report.md` + `evaluation/fpfn-results.json` (rerun post-fix; numbers above are pre-fix measurement, fixes regression-tested separately).
+
+## Pa11y htmlcs one-off (2026-12-12, second engine)
+
+Pa11y 10.0.0, `--runner htmlcs --standard WCAG2AA`, installed in
+`/tmp` only — **no permanent dependency added** (one-off second
+opinion; axe in Chromium+Ladybird remains the receipt, WAVE still
+UNTESTED/API-key, deliberately not chased).
+
+- `examples/metadata-fragility-game.html`: **0 errors**, 1 warning,
+  26 notices. Warning = 1.4.10 reflow on `<pre>`. Genuine fix:
+  `white-space:pre-wrap;overflow-wrap:anywhere` in generator +
+  example. htmlcs still warns on any `<pre>` (manual-check heuristic);
+  the `<pre>` now wraps (verified 320px). Review also caught
+  generator/example parity drift (`<main>` missing in generator)
+  and table-driven page overflow at 320px — both fixed
+  (generator regenerated example, table scroll container,
+  parity test added).
+- `examples/opposite-instructions.html`: **0 errors**, 1 warning
+  (H42 heading heuristic on a bold label paragraph — not a heading,
+  false positive), 24 notices (manual-check prompts).
+- Notices are htmlcs "check that…" prompts, not failures.

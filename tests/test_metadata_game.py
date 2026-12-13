@@ -37,3 +37,8 @@ class Regressions(unittest.TestCase):
         def ch(t,d=b""): return len(d).to_bytes(4,"big")+t+d+(_z.crc32(t+d)&0xffffffff).to_bytes(4,"big")
         png=b"\x89PNG\r\n\x1a\n"+ch(b"IHDR",bytes(13))+ch(b"caBX")+ch(b"IEND")
         self.assertIn("png_cabx_candidate",g.detect_c2pa_markers(png)["markers"])
+class Parity(unittest.TestCase):
+    def test_example_matches_generator(self):
+        ex=(Path(__file__).parent.parent/"examples"/"metadata-fragility-game.html").read_text()
+        self.assertEqual(ex, g.render_html())
+        self.assertIn("<main>", ex); self.assertIn("white-space:pre-wrap", ex)

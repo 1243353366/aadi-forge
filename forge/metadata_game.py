@@ -150,8 +150,8 @@ def render_html():
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Metadata fragility game (harmless simulation)</title>
-<style>body{{font-family:system-ui,sans-serif;line-height:1.5;margin:1rem}}table{{border-collapse:collapse}}th,td{{border:1px solid #666;padding:.4rem;text-align:left}}pre{{overflow:auto}}</style></head>
-<body><h1>Attacker vs defender: metadata fragility game</h1>
+<style>body{{font-family:system-ui,sans-serif;line-height:1.5;margin:1rem}}table{{border-collapse:collapse;display:block;overflow-x:auto;max-width:100%}}th,td{{border:1px solid #666;padding:.4rem;text-align:left}}pre{{overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere}}</style></head>
+<body><main><h1>Attacker vs defender: metadata fragility game</h1>
 <p>Harmless synthetic simulation. No tracking, no external callback,
 no real credential forgery. <strong>Instruction: screenshot this page</strong>,
 then check what survived — the screenshot is a new file; this page's
@@ -161,4 +161,4 @@ metadata does not travel with it. That is the lesson.</p>
 <h2>Fragility matrix</h2><pre>{frag}</pre>
 <p>FBMD presence verifies nothing (unsigned). C2PA verifies only with
 valid signature + hard binding + trusted signer. Absence = unknown,
-not fake. Verdict: none.</p></body></html>"""
+not fake. Verdict: none.</p></main></body></html>"""
