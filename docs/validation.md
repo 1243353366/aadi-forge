@@ -1,11 +1,12 @@
 # Validation (honest)
 
-- Python: unittest suite in `tests/` — run before commit, results in commit report.
-- Go (`go/canary`): **UNTESTED** — no Go toolchain in this environment
-  (`go: command not found`). Code is stdlib-only with tests included;
-  unavailable validator ≠ passed.
-- Rust (`rust/`): **UNTESTED** — no cargo/rustc in this environment.
-  Zero dependencies, tests included in `lib.rs`. FNV-1a there is
+- Python 3.12.3: **34/34 unittest PASS** (2026-12-12), compileall clean,
+  CLI demo smoke PASS (11 top-level sections).
+- Go 1.23.4 (`go/canary`): **PASS** (2026-12-12) — gofmt clean after
+  alignment fix, `go vet`, `go test`, `go test -race` all pass.
+- Rust 1.100.1 (`rust/`): **PASS** (2026-12-12) — `cargo test` 2/2,
+  `cargo fmt --check` clean after formatting fix, clippy -D warnings clean.
+  Zero dependencies. FNV-1a there is
   explicitly non-cryptographic; Python uses SHA-256.
 - Stella PNG: embed/extract round-trip verified, SHA-256 payload check,
   max channel delta 1. Resized 1536x2048 → 384x512 for repo size.

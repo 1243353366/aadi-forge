@@ -3,7 +3,7 @@ no fingerprint, no external callback. Allowlisted event kinds, capped."""
 KINDS={"canary_hit","tarpit_routed","tamper_detected","legitimate_pass"}
 class Sensor:
     def __init__(self,cap=10000):
-        if not isinstance(cap,int) or cap<=0: raise ValueError("cap positive int")
+        if isinstance(cap,bool) or not isinstance(cap,int) or cap<=0: raise ValueError("cap positive int")
         self.cap=cap; self.counts={k:0 for k in KINDS}; self.dropped=0
     def record(self,kind):
         if kind not in KINDS: raise ValueError(f"kind not allowlisted: {kind}")

@@ -5,7 +5,7 @@ def evaluate(item):
     name=str(item.get("name","")); reasons=[]; unknown=[]
     norm=name.lower().replace(".","").replace("-"," ")
     if "gta" in norm.split() or "grand theft" in norm: reasons.append("GTA excluded")
-    fmt=str(item.get("format","")).lower()
+    fmt=str(item.get("format","")).strip().lower()
     if fmt=="digital": reasons.append("digital excluded, physical only")
     if str(item.get("platform","")).upper()=="PS5" and fmt not in ("","physical"):
         reasons.append("PS5 must be physical disc")

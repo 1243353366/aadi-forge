@@ -54,10 +54,8 @@ https://dishantsharma.dev/blog/ladybird-shipped-a-fourth-engine-and-it-kind-of-w
 ## Go line validation
 
 - Present in repo: `go/canary` (mutex, allowlist/cap) with tests.
-- **UNTESTED here: no Go toolchain in environment** (`go` not found).
-  Intended gate when available: `gofmt -l .`, `go vet ./...`,
-  `go test ./...`, race detector `go test -race ./...` for the
-  mutex/concurrent paths. None of these were run; do not claim Go
-  correctness from Python parity.
-- Rust similarly UNTESTED (no toolchain): intended `cargo test`,
-  `cargo clippy` when available.
+- **PASS 2026-12-12, go1.23.4**: `gofmt -l .` clean (after alignment
+  fix), `go vet ./...`, `go test ./...`, `go test -race ./...` pass.
+- **Rust PASS 2026-12-12, rustc 1.100.1**: `cargo test` 2/2,
+  `cargo fmt --check` clean (after formatting fix),
+  `cargo clippy --all-targets -- -D warnings` clean.

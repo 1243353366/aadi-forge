@@ -8,7 +8,7 @@ def scan(text):
         findings.append({"type":m.group(1).lower(),"location":m.start(),
           "value_length":len(m.group(2)),
           "value_emitted":False,"risk":"dangerous_presence_not_intent"})
-    return {"findings":findings,"verdict":None,
+    return {"findings":findings[:200],"findings_capped":len(findings)>200,"verdict":None,
       "alternatives":["test fixture","placeholder","accidental disclosure","false flag"]}
 def intentional_marker(repo,session_tag,date):
     for v in (repo,session_tag,date):

@@ -37,8 +37,8 @@ accounting simulation plus this disclosed watermark. Negative-space AI canary: b
 ```sh
 python3 -m forge.cli demo
 python3 -m unittest discover -s tests -v
-go test ./...        # in go/ — UNTESTED here, no Go toolchain in env
-cargo test           # in rust/ — UNTESTED here, no Rust toolchain in env
+go test ./...        # in go/ — tested 2026-12-12, go1.23.4
+cargo test           # in rust/ — tested 2026-12-12, rustc 1.100.1
 ```
 
 Python is stdlib-only (Pillow was used once, offline, to convert the

@@ -1,6 +1,6 @@
 """1. Cross-repo evidence graph. Tags: idl:*, seam:*, mcp:*.
 Observed/inferred/unknown kept separate; competing explanations mandatory."""
-import hashlib, json
+import copy, hashlib, json
 ALLOWED_PREFIXES=("idl:","seam:","mcp:","repo:","evidence:")
 class Graph:
     def __init__(self): self.nodes={}; self.edges=[]
@@ -11,16 +11,16 @@ class Graph:
         h=hashlib.sha256(json.dumps([node_id,label,repo,sorted(tags),provenance],sort_keys=True).encode()).hexdigest()
         self.nodes[node_id]={"id":node_id,"label":label,"repo":repo,"tags":sorted(tags),
             "provenance":provenance,"sha256":h,"epistemic":"directly_present"}
-        return self.nodes[node_id]
+        return copy.deepcopy(self.nodes[node_id])
     def add_edge(self,src,dst,relation,alternatives):
         if src not in self.nodes or dst not in self.nodes: raise KeyError("unknown node")
         if isinstance(alternatives,str) or len(alternatives)<2: raise ValueError("competing explanations required (>=2, ordinary first)")
         e={"src":src,"dst":dst,"relation":relation,"alternatives":list(alternatives),
            "epistemic":"plausible_explanation","verdict":None}
-        self.edges.append(e); return e
-    def by_tag(self,tag): return [n for n in self.nodes.values() if tag in n["tags"]]
+        self.edges.append(e); return copy.deepcopy(e)
+    def by_tag(self,tag): return copy.deepcopy([n for n in self.nodes.values() if tag in n["tags"]])
     def export(self):
-        return {"nodes":list(self.nodes.values()),"edges":self.edges,"verdict":None,
+        return {"nodes":copy.deepcopy(list(self.nodes.values())),"edges":copy.deepcopy(self.edges),"verdict":None,
                 "unknown":["motive","authorship","intent"]}
 def demo():
     g=Graph()

@@ -92,3 +92,23 @@ class T(unittest.TestCase):
  def test_demo_all_ten(self):
   d=demo(); self.assertEqual(len([k for k in d if k[0].isdigit()]),10)
 if __name__=="__main__": unittest.main()
+
+class Regressions20261212(unittest.TestCase):
+    def test_seam_sorted_before_cap(self):
+        from forge.seam_spotter import spot
+        r=spot("on behalf of x "+"technically "*300)
+        self.assertEqual(r["findings"][0]["tag"],"seam:proxy")
+    def test_breadcrumb_capped(self):
+        from forge.breadcrumb_booster import scan
+        r=scan("api_key=abcdefgh "*300); self.assertEqual(len(r["findings"]),200); self.assertTrue(r["findings_capped"])
+    def test_sensor_bool_cap_rejected(self):
+        from forge.canary_sensor import Sensor
+        with self.assertRaises(ValueError): Sensor(cap=True)
+    def test_graph_copy_isolation(self):
+        from forge.evidence_graph import Graph
+        g=Graph(); n=g.add_node("a","A","r",["repo:r"],"p"); n["label"]="mutated"
+        self.assertEqual(g.export()["nodes"][0]["label"],"A")
+    def test_christmas_format_whitespace(self):
+        from forge.christmas import evaluate
+        r=evaluate({"name":"X","platform":"PS5","format":" Physical ","genre":"RPG","difficulty":"easy","era":"modern"})
+        self.assertTrue(r["eligible"],r)

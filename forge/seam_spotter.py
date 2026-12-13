@@ -16,6 +16,7 @@ def spot(text):
         for m in re.finditer(pat,text,re.I):
             findings.append({"tag":tag,"span":[m.start(),m.end()],"observed":m.group(0),
               "epistemic":"directly_present","meaning":"plausible_explanation_at_most"})
+    findings.sort(key=lambda f:f["span"][0])
     return {"findings":findings[:200],"findings_capped":len(findings)>200,"input_truncated":truncated,"verdict":None,"legal_advice":None,
       "alternatives":["ordinary precise language","legitimate process/compliance","seam exploitation (hypothesis)"],
       "note":"Letter-compliant can still be unethical; presence of a phrase proves neither."}

@@ -1,6 +1,7 @@
 //! Seam spotter + evidence chain (Rust, zero dependencies).
 //! General information only, no legal advice. A phrase is observed;
 //! meaning is plausible at most. Verdict is always None.
+//! Subset of Python patterns; not parity. Input capped at 200k chars.
 
 /// FNV-1a 64-bit. NOT cryptographic; provenance demo only.
 /// Python side uses SHA-256 for real hashes.
@@ -28,14 +29,32 @@ const SEAMS: &[(&str, &str)] = &[
 ];
 
 pub fn spot(text: &str) -> Vec<&'static str> {
-    let lower = text.chars().take(200_000).collect::<String>().to_lowercase();
+    let lower = text
+        .chars()
+        .take(200_000)
+        .collect::<String>()
+        .to_lowercase();
     let mut tags: Vec<&'static str> = Vec::new();
     for (tag, phrase) in SEAMS {
-        if lower.contains(phrase) && !tags.contains(tag) {
+        if contains_word_phrase(&lower, phrase) && !tags.contains(tag) {
             tags.push(tag);
         }
     }
     tags
+}
+
+fn contains_word_phrase(text: &str, phrase: &str) -> bool {
+    text.match_indices(phrase).any(|(i, _)| {
+        let before_ok = text[..i]
+            .chars()
+            .next_back()
+            .is_none_or(|c| !c.is_alphanumeric());
+        let after_ok = text[i + phrase.len()..]
+            .chars()
+            .next()
+            .is_none_or(|c| !c.is_alphanumeric());
+        before_ok && after_ok
+    })
 }
 
 #[cfg(test)]
@@ -52,5 +71,9 @@ mod tests {
         assert!(tags.contains(&"seam:boundary-hugging"));
         assert!(tags.contains(&"seam:fragmentation"));
         assert!(spot("ordinary precise language").is_empty());
+        assert!(spot("photo the letter arrived").is_empty());
+        assert!(spot("the rule only saysx").is_empty());
+        assert_eq!(fnv1a(b""), 0xcbf29ce484222325);
+        assert_eq!(fnv1a(b"a"), 0xaf63dc4c8601ec8c);
     }
 }

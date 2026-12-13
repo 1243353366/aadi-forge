@@ -8,43 +8,43 @@ import (
 	"sync"
 )
 
-var Kinds = map[string]bool{
+var kinds = map[string]bool{
 	"canary_hit": true, "tarpit_routed": true,
 	"tamper_detected": true, "legitimate_pass": true,
 }
 
 type Sensor struct {
-	mu sync.Mutex
-	Cap     int
-	Counts  map[string]int
-	Dropped int
+	mu      sync.Mutex
+	cap     int
+	counts  map[string]int
+	dropped int
 }
 
 func New(cap int) *Sensor {
-	return &Sensor{Cap: cap, Counts: map[string]int{}}
+	return &Sensor{cap: cap, counts: map[string]int{}}
 }
 
 func (s *Sensor) Record(kind string) (bool, error) {
 	s.mu.Lock()
 	defer s.mu.Unlock()
-	if s.Counts == nil {
-		s.Counts = map[string]int{}
+	if s.counts == nil {
+		s.counts = map[string]int{}
 	}
-	if s.Cap <= 0 {
+	if s.cap <= 0 {
 		return false, errors.New("cap must be positive")
 	}
-	if !Kinds[kind] {
+	if !kinds[kind] {
 		return false, errors.New("kind not allowlisted")
 	}
 	total := 0
-	for _, v := range s.Counts {
+	for _, v := range s.counts {
 		total += v
 	}
-	if total >= s.Cap {
-		s.Dropped++
+	if total >= s.cap {
+		s.dropped++
 		return false, nil
 	}
-	s.Counts[kind]++
+	s.counts[kind]++
 	return true, nil
 }
 
@@ -65,9 +65,19 @@ func Account(bytesServed int, disclosed, ownEndpoint, externalCallback bool) (in
 	if bytesServed < 0 || bytesServed > MaxBytes {
 		return 0, errors.New("bytes out of bounds")
 	}
-	tokens := bytesServed / 4
-	if tokens > 16384 {
-		tokens = 16384
+	return bytesServed / 4, nil
+}
+
+// Dropped reports records refused over cap.
+func (s *Sensor) Dropped() int { s.mu.Lock(); defer s.mu.Unlock(); return s.dropped }
+
+// Counts returns a copy of aggregate counts.
+func (s *Sensor) Counts() map[string]int {
+	s.mu.Lock()
+	defer s.mu.Unlock()
+	out := make(map[string]int, len(s.counts))
+	for k, v := range s.counts {
+		out[k] = v
 	}
-	return tokens, nil
+	return out
 }
