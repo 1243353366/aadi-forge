@@ -20,6 +20,7 @@ ordinary-first, **verdict always None**, no diagnosis, no credibility score.
 | + | Stella pixel provenance watermark | Python |
 | + | Meta FBMD vs Content Seal research + own-image metadata detect/strip/weird tag (`docs/meta-image-metadata.md`) | Python |
 | + | GitHub public feed: owned/forked/starred snapshot + evidence graph (`data/`, `docs/github-feed.md`) | Python |
+| + | Positive/negative/relational space + opposite-instructions experiment: scraper vs human total opposite, disclosed synthetic HTML, detector simulation who-wins (`docs/positive-negative-relational-space.md`, `examples/opposite-instructions.html`) | Python |
 
 ## Stella pixel
 
