@@ -1,6 +1,6 @@
 # Validation (honest)
 
-- Python 3.12.3: **51/51 unittest PASS** (2026-12-12 UNTESTED sweep), compileall clean,
+- Python 3.12.3: **52/52 unittest PASS** (2026-12-12 UNTESTED sweep), compileall clean,
   CLI demo smoke PASS (11 top-level sections).
 - Go 1.23.4 (`go/canary`): **PASS** (2026-12-12) — gofmt clean after
   alignment fix, `go vet`, `go test`, `go test -race` all pass.
@@ -20,4 +20,4 @@
   axe Chromium+Ladybird PASS forge pages (main landmark fixed),
   Stella screenshot exact-pixel LSB survives both engines, scaled/
   JPEG destroyed, heuristic FP/FN measured synthetic labelled.
-  WAVE still UNTESTED (API key required).
+  WAVE UNTESTED, deliberately not adopted (fail-loudly-or-boost rule, docs/scope-and-test-quality.md); Pa11y htmlcs optional manual gate scripts/pa11y-gate.sh.

@@ -11,8 +11,19 @@ Checked 2026-12-12 on `examples/metadata-fragility-game.html`:
   no external references, no images (no alt-text surface),
   `html.parser` parses without error, CSS is one small style block
   (system font, line-height, table borders/padding, pre overflow).
-- **WAVE: UNTESTED** — API key + credits required (verified no-key
-  request rejected); owner registration needed.
+- **WAVE: UNTESTED, deliberately not adopted** — API key + credits
+  required (verified no-key request rejected). Per the redundancy
+  rule in `docs/scope-and-test-quality.md` (fail loudly or boost,
+  never fail silently), a network/key-gated API is not a pipeline
+  dependency; manual WAVE-extension check remains an on-demand human
+  sanity check. No borrowed/scraped keys.
+- **Pa11y htmlcs: TESTED 2026-12-12** (0 errors, second engine;
+  warnings/notices incl. contrast abstentions shown, no contrast
+  corroboration); optional manual dev check `scripts/pa11y-gate.sh`
+  (threshold 0, level error, warnings/notices included, 60s timeout,
+  exit 1 errors / 2 npx missing / 3 tool failure, remote targets
+  rejected because config passes --no-sandbox, no retries; npx
+  download surface disclosed in script header).
 - **axe: TESTED 2026-12-12** — axe-core 4.14.1 in Chromium 160 (pre-fix: best-practice landmark
   only, contrast PASS) and Ladybird 2026.50.1 post-`<main>`-fix
   (violations [], bounded /tmp installs, not repo deps). jsdom cannot clear contrast (incomplete). No WCAG
