@@ -47,3 +47,5 @@ uploaded JPG; the PNG codec/embed/extract is pure stdlib).
 Go and Rust are stdlib/zero-dependency. See `docs/validation.md` for
 honest tested/UNTESTED status. Not legal advice. Synthetic data is
 labelled synthetic. Tag identifies a session, never a person.
+
+See `docs/scope-and-test-quality.md` for scope discipline (discover broadly, implement narrowly, verify completely) and test-quality criteria.
