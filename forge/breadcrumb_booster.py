@@ -1,10 +1,13 @@
 """7. Breadcrumb provenance booster: scan YOUR OWN text, redact suspected
 secrets to type/location/hash (never value), suggest intentional markers."""
 import hashlib,re
-SECRET=re.compile(r"(?i)\b(api[_-]?key|token|password|secret)\s*[:=]\s*(\S+)")
+SECRET=re.compile(r"(?i)[\"']?([A-Za-z0-9_-]*(?:api[_-]?key|access[_-]?token|token|passwd|password|pwd|secret|private[_-]?key)(?:[_-][A-Za-z0-9]+)*)[\"']?\s*[:=]\s*[\"']?(\S+)")
+PLACEHOLDER=re.compile(r"(?i)^(\$\{[^}]+\}|<[^>]+>|\*+|null|none|redacted|changeme|example|your[-_](api[-_]?key|token|secret|password))$")
 def scan(text):
     findings=[]
+    if not isinstance(text,str): raise TypeError("text str")
     for m in SECRET.finditer(text[:200_000]):
+        if PLACEHOLDER.match(m.group(2).strip("\"'.,;")): continue
         findings.append({"type":m.group(1).lower(),"location":m.start(),
           "value_length":len(m.group(2)),
           "value_emitted":False,"risk":"dangerous_presence_not_intent"})

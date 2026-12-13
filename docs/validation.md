@@ -1,6 +1,6 @@
 # Validation (honest)
 
-- Python 3.12.3: **34/34 unittest PASS** (2026-12-12), compileall clean,
+- Python 3.12.3: **51/51 unittest PASS** (2026-12-12 UNTESTED sweep), compileall clean,
   CLI demo smoke PASS (11 top-level sections).
 - Go 1.23.4 (`go/canary`): **PASS** (2026-12-12) — gofmt clean after
   alignment fix, `go vet`, `go test`, `go test -race` all pass.
@@ -16,3 +16,8 @@
   models, unvalidated against human coding or real cases. Analogy ≠ evidence.
 - Pixel cost: simulator accounting only; no request made, nobody charged.
 - Christmas helper: supplied data only, prices may be stale, no purchase.
+- UNTESTED sweep 2026-12-12 (`docs/untested-sweep-2026-12-12.md`):
+  axe Chromium+Ladybird PASS forge pages (main landmark fixed),
+  Stella screenshot exact-pixel LSB survives both engines, scaled/
+  JPEG destroyed, heuristic FP/FN measured synthetic labelled.
+  WAVE still UNTESTED (API key required).

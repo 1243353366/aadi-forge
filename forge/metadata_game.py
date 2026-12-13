@@ -72,7 +72,7 @@ def detect_c2pa_markers(data: bytes):
             if pos+2>len(data): break
             ln=int.from_bytes(data[pos:pos+2],"big")
             if ln<2 or pos+ln>len(data): break
-            if marker==0xEB and data[pos+2:pos+4]==b"JP": found.append("jpeg_app11_jumbf_candidate")
+            if marker==0xEB and data[pos+2:pos+4]==b"JP" and b"jumb" in data[pos+2:pos+ln]: found.append("jpeg_app11_jumbf_candidate")
             pos+=ln
     elif data[:8]==b"\x89PNG\r\n\x1a\n":
         import zlib as _z
@@ -103,18 +103,18 @@ def contradictions(records):
             raise ValueError("record field bound")
         if not isinstance(claim,dict) or not isinstance(obs,dict): raise ValueError("claim/observed dict")
         def _rk(k): return k if isinstance(k,str) and "fbmd" not in k.lower() and len(k)<=80 else "redacted"
-        diffs=[_rk(k) for k in claim if k in obs and (claim[k]!=obs[k] or type(claim[k]) is not type(obs[k]))]
+        diffs=[_rk(k) for k in claim if k in obs and not (claim[k]==obs[k] and isinstance(claim[k],bool)==isinstance(obs[k],bool) or (isinstance(claim[k],float) and isinstance(obs[k],float) and claim[k]!=claim[k] and obs[k]!=obs[k]))]  # 1==1.0 representational; True!=1; NaN==NaN here
         missing=[_rk(k) for k in claim if k not in obs]
         extra=[_rk(k) for k in obs if k not in claim]
-        diffs=diffs+extra
+        # extra observed fields are not contradictions (FP/FN eval)
         rid=r.get("id")
         if not isinstance(rid,(str,int)) or (isinstance(rid,str) and ("fbmd" in rid.lower() or len(rid)>80)): rid="redacted"
-        out.append({"id":rid,"happy_path":bool(claim) and not diffs and not missing,
-          "contradictions":diffs,"missing_observed":missing,"verdict":None,
+        out.append({"id":rid,"happy_path":bool(claim) and not diffs and not missing and not extra,
+          "contradictions":diffs,"extra_observed":extra,"missing_observed":missing,"verdict":None,
           "competing":["ordinary: re-encode/export changed fields",
             "stale metadata copied from another file",
             "deliberate metadata editing (unsigned layers)",
-            "detector/parser error","missing observation, not consistency"] if diffs or missing else
+            "detector/parser error","missing observation, not consistency"] if diffs or missing or extra else
             ["consistent record","copied consistent metadata"]})
     return out
 

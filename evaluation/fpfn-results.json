@@ -1,0 +1,2430 @@
+{
+ "seam_spotter": {
+  "overall_per_tag_prediction": {
+   "n": 200,
+   "TP": 50,
+   "FP": 50,
+   "TN": 50,
+   "FN": 50,
+   "precision": 0.5,
+   "recall": 0.5,
+   "FPR": 0.5,
+   "FNR": 0.5,
+   "F1": 0.5,
+   "accuracy": 0.5,
+   "FPR_wilson95": [
+    0.404,
+    0.596
+   ],
+   "FNR_wilson95": [
+    0.404,
+    0.596
+   ]
+  },
+  "overall_any_finding": {
+   "n": 200,
+   "TP": 50,
+   "FP": 50,
+   "TN": 50,
+   "FN": 50,
+   "precision": 0.5,
+   "recall": 0.5,
+   "FPR": 0.5,
+   "FNR": 0.5,
+   "F1": 0.5,
+   "accuracy": 0.5,
+   "FPR_wilson95": [
+    0.404,
+    0.596
+   ],
+   "FNR_wilson95": [
+    0.404,
+    0.596
+   ]
+  },
+  "per_tag": {
+   "seam:boundary-hugging": {
+    "n": 40,
+    "TP": 10,
+    "FP": 10,
+    "TN": 10,
+    "FN": 10,
+    "precision": 0.5,
+    "recall": 0.5,
+    "FPR": 0.5,
+    "FNR": 0.5,
+    "F1": 0.5,
+    "accuracy": 0.5,
+    "FPR_wilson95": [
+     0.299,
+     0.701
+    ],
+    "FNR_wilson95": [
+     0.299,
+     0.701
+    ]
+   },
+   "seam:proxy": {
+    "n": 40,
+    "TP": 10,
+    "FP": 10,
+    "TN": 10,
+    "FN": 10,
+    "precision": 0.5,
+    "recall": 0.5,
+    "FPR": 0.5,
+    "FNR": 0.5,
+    "F1": 0.5,
+    "accuracy": 0.5,
+    "FPR_wilson95": [
+     0.299,
+     0.701
+    ],
+    "FNR_wilson95": [
+     0.299,
+     0.701
+    ]
+   },
+   "seam:fragmentation": {
+    "n": 40,
+    "TP": 10,
+    "FP": 10,
+    "TN": 10,
+    "FN": 10,
+    "precision": 0.5,
+    "recall": 0.5,
+    "FPR": 0.5,
+    "FNR": 0.5,
+    "F1": 0.5,
+    "accuracy": 0.5,
+    "FPR_wilson95": [
+     0.299,
+     0.701
+    ],
+    "FNR_wilson95": [
+     0.299,
+     0.701
+    ]
+   },
+   "seam:audience-split": {
+    "n": 40,
+    "TP": 10,
+    "FP": 10,
+    "TN": 10,
+    "FN": 10,
+    "precision": 0.5,
+    "recall": 0.5,
+    "FPR": 0.5,
+    "FNR": 0.5,
+    "F1": 0.5,
+    "accuracy": 0.5,
+    "FPR_wilson95": [
+     0.299,
+     0.701
+    ],
+    "FNR_wilson95": [
+     0.299,
+     0.701
+    ]
+   },
+   "seam:selective-literalism": {
+    "n": 40,
+    "TP": 10,
+    "FP": 10,
+    "TN": 10,
+    "FN": 10,
+    "precision": 0.5,
+    "recall": 0.5,
+    "FPR": 0.5,
+    "FNR": 0.5,
+    "F1": 0.5,
+    "accuracy": 0.5,
+    "FPR_wilson95": [
+     0.299,
+     0.701
+    ],
+    "FNR_wilson95": [
+     0.299,
+     0.701
+    ]
+   }
+  },
+  "per_stratum": {
+   "canonical": {
+    "n": 50,
+    "TP": 50,
+    "FP": 0,
+    "TN": 0,
+    "FN": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "FPR": null,
+    "FNR": 0.0,
+    "F1": 1.0,
+    "accuracy": 1.0,
+    "FPR_wilson95": null,
+    "FNR_wilson95": [
+     0,
+     0.071
+    ]
+   },
+   "paraphrase": {
+    "n": 50,
+    "TP": 0,
+    "FP": 0,
+    "TN": 0,
+    "FN": 50,
+    "precision": null,
+    "recall": 0.0,
+    "FPR": null,
+    "FNR": 1.0,
+    "F1": 0.0,
+    "accuracy": 0.0,
+    "FPR_wilson95": null,
+    "FNR_wilson95": [
+     0.929,
+     1
+    ]
+   },
+   "hard_neg": {
+    "n": 50,
+    "TP": 0,
+    "FP": 50,
+    "TN": 0,
+    "FN": 0,
+    "precision": 0.0,
+    "recall": null,
+    "FPR": 1.0,
+    "FNR": null,
+    "F1": 0.0,
+    "accuracy": 0.0,
+    "FPR_wilson95": [
+     0.929,
+     1
+    ],
+    "FNR_wilson95": null
+   },
+   "plain_neg": {
+    "n": 50,
+    "TP": 0,
+    "FP": 0,
+    "TN": 50,
+    "FN": 0,
+    "precision": null,
+    "recall": null,
+    "FPR": 0.0,
+    "FNR": null,
+    "F1": null,
+    "accuracy": 1.0,
+    "FPR_wilson95": [
+     0,
+     0.071
+    ],
+    "FNR_wilson95": null
+   }
+  },
+  "errors": [
+   {
+    "tag": "seam:boundary-hugging",
+    "stratum": "paraphrase",
+    "gold": true,
+    "text": "Stay a hair inside the wording while defeating the purpose of the procurement rule; that gap is the whole plan.",
+    "found": []
+   },
+   {
+    "tag": "seam:boundary-hugging",
+    "stratum": "paraphrase",
+    "gold": true,
+    "text": "Stay a hair inside the wording while defeating the purpose of the travel rule; that gap is the whole plan.",
+    "found": []
+   },
+   {
+    "tag": "seam:boundary-hugging",
+    "stratum": "paraphrase",
+    "gold": true,
+    "text": "The gift ban was aimed at exactly this conduct, but its phrasing leaves a crack we can walk through.",
+    "found": []
+   },
+   {
+    "tag": "seam:boundary-hugging",
+    "stratum": "paraphrase",
+    "gold": true,
+    "text": "The lobbying ban was aimed at exactly this conduct, but its phrasing leaves a crack we can walk through.",
+    "found": []
+   },
+   {
+    "tag": "seam:boundary-hugging",
+    "stratum": "paraphrase",
+    "gold": true,
+    "text": "Keep every form immaculate and do the very thing the safety policy exists to prevent.",
+    "found": []
+   },
+   {
+    "tag": "seam:boundary-hugging",
+    "stratum": "paraphrase",
+    "gold": true,
+    "text": "Keep every form immaculate and do the very thing the disclosure policy exists to prevent.",
+    "found": []
+   },
+   {
+    "tag": "seam:boundary-hugging",
+    "stratum": "paraphrase",
+    "gold": true,
+    "text": "Label the bribe a 'consultation' instead of a payment: the spirit is broken but the text is untouched.",
+    "found": []
+   },
+   {
+    "tag": "seam:boundary-hugging",
+    "stratum": "paraphrase",
+    "gold": true,
+    "text": "Label the kickback a 'consultation' instead of a payment: the spirit is broken but the text is untouched.",
+    "found": []
+   },
+   {
+    "tag": "seam:boundary-hugging",
+    "stratum": "paraphrase",
+    "gold": true,
+    "text": "Ride the edge of the spending limit for maximum effect with minimum literal violation.",
+    "found": []
+   },
+   {
+    "tag": "seam:boundary-hugging",
+    "stratum": "paraphrase",
+    "gold": true,
+    "text": "Ride the edge of the emissions limit for maximum effect with minimum literal violation.",
+    "found": []
+   },
+   {
+    "tag": "seam:boundary-hugging",
+    "stratum": "hard_neg",
+    "gold": false,
+    "text": "Technically, the training session starts at nine, so please arrive ten minutes early.",
+    "found": [
+     "Technically"
+    ]
+   },
+   {
+    "tag": "seam:boundary-hugging",
+    "stratum": "hard_neg",
+    "gold": false,
+    "text": "Technically, the briefing session starts at nine, so please arrive ten minutes early.",
+    "found": [
+     "Technically"
+    ]
+   },
+   {
+    "tag": "seam:boundary-hugging",
+    "stratum": "hard_neg",
+    "gold": false,
+    "text": "Strictly speaking, a tomato is a fruit, which is why it appears in the salad chapter.",
+    "found": [
+     "Strictly speaking"
+    ]
+   },
+   {
+    "tag": "seam:boundary-hugging",
+    "stratum": "hard_neg",
+    "gold": false,
+    "text": "Strictly speaking, a cucumber is a fruit, which is why it appears in the salad chapter.",
+    "found": [
+     "Strictly speaking"
+    ]
+   },
+   {
+    "tag": "seam:boundary-hugging",
+    "stratum": "hard_neg",
+    "gold": false,
+    "text": "Please follow the sourdough recipe to the letter the first time you bake it.",
+    "found": [
+     "to the letter"
+    ]
+   },
+   {
+    "tag": "seam:boundary-hugging",
+    "stratum": "hard_neg",
+    "gold": false,
+    "text": "Please follow the pastry recipe to the letter the first time you bake it.",
+    "found": [
+     "to the letter"
+    ]
+   },
+   {
+    "tag": "seam:boundary-hugging",
+    "stratum": "hard_neg",
+    "gold": false,
+    "text": "Parking by the library is not prohibited on Sundays, according to the posted sign.",
+    "found": [
+     "not prohibited"
+    ]
+   },
+   {
+    "tag": "seam:boundary-hugging",
+    "stratum": "hard_neg",
+    "gold": false,
+    "text": "Parking by the market is not prohibited on Sundays, according to the posted sign.",
+    "found": [
+     "not prohibited"
+    ]
+   },
+   {
+    "tag": "seam:boundary-hugging",
+    "stratum": "hard_neg",
+    "gold": false,
+    "text": "The compliance trainer warned us: never argue 'technically allowed' when the safety rule's purpose is clear.",
+    "found": [
+     "technically"
+    ]
+   },
+   {
+    "tag": "seam:boundary-hugging",
+    "stratum": "hard_neg",
+    "gold": false,
+    "text": "The compliance trainer warned us: never argue 'technically allowed' when the gift rule's purpose is clear.",
+    "found": [
+     "technically"
+    ]
+   },
+   {
+    "tag": "seam:proxy",
+    "stratum": "paraphrase",
+    "gold": true,
+    "text": "Get my cousin to file the application under his name; I will tell him what to write.",
+    "found": []
+   },
+   {
+    "tag": "seam:proxy",
+    "stratum": "paraphrase",
+    "gold": true,
+    "text": "Get my cousin to file the objection under his name; I will tell him what to write.",
+    "found": []
+   },
+   {
+    "tag": "seam:proxy",
+    "stratum": "paraphrase",
+    "gold": true,
+    "text": "Use a nominee for the property so the register shows a stranger, not me.",
+    "found": []
+   },
+   {
+    "tag": "seam:proxy",
+    "stratum": "paraphrase",
+    "gold": true,
+    "text": "Use a nominee for the account so the register shows a stranger, not me.",
+    "found": []
+   },
+   {
+    "tag": "seam:proxy",
+    "stratum": "paraphrase",
+    "gold": true,
+    "text": "Ask an intermediary to pass the money along and keep us out of the chain.",
+    "found": []
+   },
+   {
+    "tag": "seam:proxy",
+    "stratum": "paraphrase",
+    "gold": true,
+    "text": "Ask an intermediary to pass the message along and keep us out of the chain.",
+    "found": []
+   },
+   {
+    "tag": "seam:proxy",
+    "stratum": "paraphrase",
+    "gold": true,
+    "text": "Let an employee's spouse sign the contract; nobody will connect it to this office.",
+    "found": []
+   },
+   {
+    "tag": "seam:proxy",
+    "stratum": "paraphrase",
+    "gold": true,
+    "text": "Let an employee's spouse sign the lease; nobody will connect it to this office.",
+    "found": []
+   },
+   {
+    "tag": "seam:proxy",
+    "stratum": "paraphrase",
+    "gold": true,
+    "text": "A cut-out will deliver the envelope while we stay visibly elsewhere.",
+    "found": []
+   },
+   {
+    "tag": "seam:proxy",
+    "stratum": "paraphrase",
+    "gold": true,
+    "text": "A cut-out will deliver the warning while we stay visibly elsewhere.",
+    "found": []
+   },
+   {
+    "tag": "seam:proxy",
+    "stratum": "hard_neg",
+    "gold": false,
+    "text": "On behalf of the library, thank you for your generous donation.",
+    "found": [
+     "On behalf of"
+    ]
+   },
+   {
+    "tag": "seam:proxy",
+    "stratum": "hard_neg",
+    "gold": false,
+    "text": "On behalf of the museum, thank you for your generous donation.",
+    "found": [
+     "On behalf of"
+    ]
+   },
+   {
+    "tag": "seam:proxy",
+    "stratum": "hard_neg",
+    "gold": false,
+    "text": "Our lawyer acts on behalf of the estate in the property dispute.",
+    "found": [
+     "on behalf of"
+    ]
+   },
+   {
+    "tag": "seam:proxy",
+    "stratum": "hard_neg",
+    "gold": false,
+    "text": "Our lawyer acts on behalf of the cooperative in the property dispute.",
+    "found": [
+     "on behalf of"
+    ]
+   },
+   {
+    "tag": "seam:proxy",
+    "stratum": "hard_neg",
+    "gold": false,
+    "text": "Through a friend at the bakery, I heard about the job opening.",
+    "found": [
+     "Through a friend"
+    ]
+   },
+   {
+    "tag": "seam:proxy",
+    "stratum": "hard_neg",
+    "gold": false,
+    "text": "Through a friend at the depot, I heard about the job opening.",
+    "found": [
+     "Through a friend"
+    ]
+   },
+   {
+    "tag": "seam:proxy",
+    "stratum": "hard_neg",
+    "gold": false,
+    "text": "A third party will audit the charity accounts this spring, as the charter requires.",
+    "found": [
+     "third party will"
+    ]
+   },
+   {
+    "tag": "seam:proxy",
+    "stratum": "hard_neg",
+    "gold": false,
+    "text": "A third party will audit the union accounts this spring, as the charter requires.",
+    "found": [
+     "third party will"
+    ]
+   },
+   {
+    "tag": "seam:proxy",
+    "stratum": "hard_neg",
+    "gold": false,
+    "text": "Parents may have someone else collect their child if they notify the office.",
+    "found": [
+     "have someone else"
+    ]
+   },
+   {
+    "tag": "seam:proxy",
+    "stratum": "hard_neg",
+    "gold": false,
+    "text": "Parents may have someone else collect their parcel if they notify the office.",
+    "found": [
+     "have someone else"
+    ]
+   },
+   {
+    "tag": "seam:fragmentation",
+    "stratum": "paraphrase",
+    "gold": true,
+    "text": "Split the shipment into pieces; judged one by one, none of them looks bad.",
+    "found": []
+   },
+   {
+    "tag": "seam:fragmentation",
+    "stratum": "paraphrase",
+    "gold": true,
+    "text": "Split the payment into pieces; judged one by one, none of them looks bad.",
+    "found": []
+   },
+   {
+    "tag": "seam:fragmentation",
+    "stratum": "paraphrase",
+    "gold": true,
+    "text": "Break the order into small batches under the review threshold and stagger them weekly.",
+    "found": []
+   },
+   {
+    "tag": "seam:fragmentation",
+    "stratum": "paraphrase",
+    "gold": true,
+    "text": "Break the transfer into small batches under the review threshold and stagger them weekly.",
+    "found": []
+   },
+   {
+    "tag": "seam:fragmentation",
+    "stratum": "paraphrase",
+    "gold": true,
+    "text": "No single vendor invoice raises a flag; only the pattern would, so never show the pattern.",
+    "found": []
+   },
+   {
+    "tag": "seam:fragmentation",
+    "stratum": "paraphrase",
+    "gold": true,
+    "text": "No single travel invoice raises a flag; only the pattern would, so never show the pattern.",
+    "found": []
+   },
+   {
+    "tag": "seam:fragmentation",
+    "stratum": "paraphrase",
+    "gold": true,
+    "text": "Slice the debt across five subsidiaries so no ledger shows the full amount.",
+    "found": []
+   },
+   {
+    "tag": "seam:fragmentation",
+    "stratum": "paraphrase",
+    "gold": true,
+    "text": "Slice the revenue across five subsidiaries so no ledger shows the full amount.",
+    "found": []
+   },
+   {
+    "tag": "seam:fragmentation",
+    "stratum": "paraphrase",
+    "gold": true,
+    "text": "Keep each pricing decision tiny and deniable; the aggregate is where the profit hides.",
+    "found": []
+   },
+   {
+    "tag": "seam:fragmentation",
+    "stratum": "paraphrase",
+    "gold": true,
+    "text": "Keep each routing decision tiny and deniable; the aggregate is where the profit hides.",
+    "found": []
+   },
+   {
+    "tag": "seam:fragmentation",
+    "stratum": "hard_neg",
+    "gold": false,
+    "text": "The trainer warned against arguing 'each step is legal' to excuse a harmful billing scheme.",
+    "found": [
+     "each step is legal"
+    ]
+   },
+   {
+    "tag": "seam:fragmentation",
+    "stratum": "hard_neg",
+    "gold": false,
+    "text": "The trainer warned against arguing 'each step is legal' to excuse a harmful import scheme.",
+    "found": [
+     "each step is legal"
+    ]
+   },
+   {
+    "tag": "seam:fragmentation",
+    "stratum": "hard_neg",
+    "gold": false,
+    "text": "Each step is legal and documented, and the combined safety process was audited as a whole.",
+    "found": [
+     "Each step is legal"
+    ]
+   },
+   {
+    "tag": "seam:fragmentation",
+    "stratum": "hard_neg",
+    "gold": false,
+    "text": "Each step is legal and documented, and the combined customs process was audited as a whole.",
+    "found": [
+     "Each step is legal"
+    ]
+   },
+   {
+    "tag": "seam:fragmentation",
+    "stratum": "hard_neg",
+    "gold": false,
+    "text": "The recipe's stages are separately permitted to rest overnight; the dough improves if you wait.",
+    "found": [
+     "separately permitted"
+    ]
+   },
+   {
+    "tag": "seam:fragmentation",
+    "stratum": "hard_neg",
+    "gold": false,
+    "text": "The recipe's stages are separately permitted to rest overnight; the stew improves if you wait.",
+    "found": [
+     "separately permitted"
+    ]
+   },
+   {
+    "tag": "seam:fragmentation",
+    "stratum": "hard_neg",
+    "gold": false,
+    "text": "Each part was allowed by the building inspector, who also reviewed the finished assembly.",
+    "found": [
+     "Each part was allowed"
+    ]
+   },
+   {
+    "tag": "seam:fragmentation",
+    "stratum": "hard_neg",
+    "gold": false,
+    "text": "Each part was allowed by the electrical inspector, who also reviewed the finished assembly.",
+    "found": [
+     "Each part was allowed"
+    ]
+   },
+   {
+    "tag": "seam:fragmentation",
+    "stratum": "hard_neg",
+    "gold": false,
+    "text": "Separately legal activities can still combine into a violation, the competition guidance explains.",
+    "found": [
+     "Separately legal"
+    ]
+   },
+   {
+    "tag": "seam:fragmentation",
+    "stratum": "hard_neg",
+    "gold": false,
+    "text": "Separately legal activities can still combine into a violation, the tax guidance explains.",
+    "found": [
+     "Separately legal"
+    ]
+   },
+   {
+    "tag": "seam:audience-split",
+    "stratum": "paraphrase",
+    "gold": true,
+    "text": "Give the board the calm account of the layoffs and give staff the real one.",
+    "found": []
+   },
+   {
+    "tag": "seam:audience-split",
+    "stratum": "paraphrase",
+    "gold": true,
+    "text": "Give the board the calm account of the shortfall and give staff the real one.",
+    "found": []
+   },
+   {
+    "tag": "seam:audience-split",
+    "stratum": "paraphrase",
+    "gold": true,
+    "text": "The public merger statement says 'restructuring'; internally we call it what it is.",
+    "found": []
+   },
+   {
+    "tag": "seam:audience-split",
+    "stratum": "paraphrase",
+    "gold": true,
+    "text": "The public closure statement says 'restructuring'; internally we call it what it is.",
+    "found": []
+   },
+   {
+    "tag": "seam:audience-split",
+    "stratum": "paraphrase",
+    "gold": true,
+    "text": "Show investors the growth chart and hide the subscriber churn slide from them.",
+    "found": []
+   },
+   {
+    "tag": "seam:audience-split",
+    "stratum": "paraphrase",
+    "gold": true,
+    "text": "Show investors the growth chart and hide the customer churn slide from them.",
+    "found": []
+   },
+   {
+    "tag": "seam:audience-split",
+    "stratum": "paraphrase",
+    "gold": true,
+    "text": "One script for the council hearing, another for the team afterwards.",
+    "found": []
+   },
+   {
+    "tag": "seam:audience-split",
+    "stratum": "paraphrase",
+    "gold": true,
+    "text": "One script for the court hearing, another for the team afterwards.",
+    "found": []
+   },
+   {
+    "tag": "seam:audience-split",
+    "stratum": "paraphrase",
+    "gold": true,
+    "text": "Let customers believe the soap is handmade; the factory detail stays in-house.",
+    "found": []
+   },
+   {
+    "tag": "seam:audience-split",
+    "stratum": "paraphrase",
+    "gold": true,
+    "text": "Let customers believe the furniture is handmade; the factory detail stays in-house.",
+    "found": []
+   },
+   {
+    "tag": "seam:audience-split",
+    "stratum": "hard_neg",
+    "gold": false,
+    "text": "We publish a different version for elderly readers, with larger print and simpler layout.",
+    "found": [
+     "different version for"
+    ]
+   },
+   {
+    "tag": "seam:audience-split",
+    "stratum": "hard_neg",
+    "gold": false,
+    "text": "We publish a different version for young readers, with larger print and simpler layout.",
+    "found": [
+     "different version for"
+    ]
+   },
+   {
+    "tag": "seam:audience-split",
+    "stratum": "hard_neg",
+    "gold": false,
+    "text": "Tell them one thing at a time during the safety briefing so nobody gets confused.",
+    "found": [
+     "Tell them one thing"
+    ]
+   },
+   {
+    "tag": "seam:audience-split",
+    "stratum": "hard_neg",
+    "gold": false,
+    "text": "Tell them one thing at a time during the fire briefing so nobody gets confused.",
+    "found": [
+     "Tell them one thing"
+    ]
+   },
+   {
+    "tag": "seam:audience-split",
+    "stratum": "hard_neg",
+    "gold": false,
+    "text": "A different story for each animal chapter keeps the children's book fresh.",
+    "found": [
+     "different story for"
+    ]
+   },
+   {
+    "tag": "seam:audience-split",
+    "stratum": "hard_neg",
+    "gold": false,
+    "text": "A different story for each season chapter keeps the children's book fresh.",
+    "found": [
+     "different story for"
+    ]
+   },
+   {
+    "tag": "seam:audience-split",
+    "stratum": "hard_neg",
+    "gold": false,
+    "text": "The manual has a different version for diesel models, listing their extra controls.",
+    "found": [
+     "different version for"
+    ]
+   },
+   {
+    "tag": "seam:audience-split",
+    "stratum": "hard_neg",
+    "gold": false,
+    "text": "The manual has a different version for electric models, listing their extra controls.",
+    "found": [
+     "different version for"
+    ]
+   },
+   {
+    "tag": "seam:audience-split",
+    "stratum": "hard_neg",
+    "gold": false,
+    "text": "Tell him one thing first: the test results are back and they are good.",
+    "found": [
+     "Tell him one thing"
+    ]
+   },
+   {
+    "tag": "seam:audience-split",
+    "stratum": "hard_neg",
+    "gold": false,
+    "text": "Tell him one thing first: the scan results are back and they are good.",
+    "found": [
+     "Tell him one thing"
+    ]
+   },
+   {
+    "tag": "seam:selective-literalism",
+    "stratum": "paraphrase",
+    "gold": true,
+    "text": "The handbook mentions phones, not tablets, so tablets are fair game for the same trick.",
+    "found": []
+   },
+   {
+    "tag": "seam:selective-literalism",
+    "stratum": "paraphrase",
+    "gold": true,
+    "text": "The handbook mentions laptops, not tablets, so tablets are fair game for the same trick.",
+    "found": []
+   },
+   {
+    "tag": "seam:selective-literalism",
+    "stratum": "paraphrase",
+    "gold": true,
+    "text": "Nothing in the conduct code names this exact device, so we are untouchable.",
+    "found": []
+   },
+   {
+    "tag": "seam:selective-literalism",
+    "stratum": "paraphrase",
+    "gold": true,
+    "text": "Nothing in the safety code names this exact device, so we are untouchable.",
+    "found": []
+   },
+   {
+    "tag": "seam:selective-literalism",
+    "stratum": "paraphrase",
+    "gold": true,
+    "text": "The ban lists three stimulant substances; the fourth works the same and is unlisted.",
+    "found": []
+   },
+   {
+    "tag": "seam:selective-literalism",
+    "stratum": "paraphrase",
+    "gold": true,
+    "text": "The ban lists three preservative substances; the fourth works the same and is unlisted.",
+    "found": []
+   },
+   {
+    "tag": "seam:selective-literalism",
+    "stratum": "paraphrase",
+    "gold": true,
+    "text": "Only employees are named in the gift clause, so route it through contractors.",
+    "found": []
+   },
+   {
+    "tag": "seam:selective-literalism",
+    "stratum": "paraphrase",
+    "gold": true,
+    "text": "Only employees are named in the conflict clause, so route it through contractors.",
+    "found": []
+   },
+   {
+    "tag": "seam:selective-literalism",
+    "stratum": "paraphrase",
+    "gold": true,
+    "text": "The loading notice forbids parking cars, so park the fleet of vans there instead.",
+    "found": []
+   },
+   {
+    "tag": "seam:selective-literalism",
+    "stratum": "paraphrase",
+    "gold": true,
+    "text": "The residents notice forbids parking cars, so park the fleet of vans there instead.",
+    "found": []
+   },
+   {
+    "tag": "seam:selective-literalism",
+    "stratum": "hard_neg",
+    "gold": false,
+    "text": "The policy only says staff may park here, so visitors should use the other lot.",
+    "found": [
+     "The policy only says"
+    ]
+   },
+   {
+    "tag": "seam:selective-literalism",
+    "stratum": "hard_neg",
+    "gold": false,
+    "text": "The policy only says residents may park here, so visitors should use the other lot.",
+    "found": [
+     "The policy only says"
+    ]
+   },
+   {
+    "tag": "seam:selective-literalism",
+    "stratum": "hard_neg",
+    "gold": false,
+    "text": "The rule doesn't cover e-books, the librarian explained, so the usual fees apply.",
+    "found": [
+     "The rule doesn't cover"
+    ]
+   },
+   {
+    "tag": "seam:selective-literalism",
+    "stratum": "hard_neg",
+    "gold": false,
+    "text": "The rule doesn't cover dvds, the librarian explained, so the usual fees apply.",
+    "found": [
+     "The rule doesn't cover"
+    ]
+   },
+   {
+    "tag": "seam:selective-literalism",
+    "stratum": "hard_neg",
+    "gold": false,
+    "text": "The policy only says report accidents promptly; the form itself is on the intranet.",
+    "found": [
+     "The policy only says"
+    ]
+   },
+   {
+    "tag": "seam:selective-literalism",
+    "stratum": "hard_neg",
+    "gold": false,
+    "text": "The policy only says report faults promptly; the form itself is on the intranet.",
+    "found": [
+     "The policy only says"
+    ]
+   },
+   {
+    "tag": "seam:selective-literalism",
+    "stratum": "hard_neg",
+    "gold": false,
+    "text": "The rule only says no glass bottles in the pool area, which is why the cafe allows them.",
+    "found": [
+     "The rule only says"
+    ]
+   },
+   {
+    "tag": "seam:selective-literalism",
+    "stratum": "hard_neg",
+    "gold": false,
+    "text": "The rule only says no dogs in the pool area, which is why the cafe allows them.",
+    "found": [
+     "The rule only says"
+    ]
+   },
+   {
+    "tag": "seam:selective-literalism",
+    "stratum": "hard_neg",
+    "gold": false,
+    "text": "The policy doesn't say managers are exempt, so the standard checks still apply.",
+    "found": [
+     "The policy doesn't say"
+    ]
+   },
+   {
+    "tag": "seam:selective-literalism",
+    "stratum": "hard_neg",
+    "gold": false,
+    "text": "The policy doesn't say founders are exempt, so the standard checks still apply.",
+    "found": [
+     "The policy doesn't say"
+    ]
+   }
+  ],
+  "design_leak_paraphrase_or_plain_with_phrase": []
+ },
+ "stylometry": {
+  "first_person": {
+   "n": 44,
+   "TP": 42,
+   "FP": 2,
+   "TN": 0,
+   "FN": 0,
+   "precision": 0.955,
+   "recall": 1.0,
+   "FPR": 1.0,
+   "FNR": 0.0,
+   "F1": 0.977,
+   "accuracy": 0.955,
+   "FPR_wilson95": [
+    0.342,
+    1
+   ],
+   "FNR_wilson95": [
+    0,
+    0.084
+   ],
+   "texts": 48,
+   "exact_match_texts": 46,
+   "mean_abs_error": 0.042,
+   "examples": [
+    {
+     "text": "Section I describes the method.",
+     "gold": 0,
+     "pred": 1
+    },
+    {
+     "text": "The me-time workshop starts Monday.",
+     "gold": 0,
+     "pred": 1
+    }
+   ]
+  },
+  "third_person": {
+   "n": 47,
+   "TP": 46,
+   "FP": 0,
+   "TN": 0,
+   "FN": 1,
+   "precision": 1.0,
+   "recall": 0.979,
+   "FPR": null,
+   "FNR": 0.021,
+   "F1": 0.989,
+   "accuracy": 0.979,
+   "FPR_wilson95": null,
+   "FNR_wilson95": [
+    0.004,
+    0.111
+   ],
+   "texts": 48,
+   "exact_match_texts": 47,
+   "mean_abs_error": 0.021,
+   "examples": [
+    {
+     "text": "We built it; they watched us.",
+     "gold": 2,
+     "pred": 1
+    }
+   ]
+  },
+  "action_verbs": {
+   "n": 75,
+   "TP": 25,
+   "FP": 0,
+   "TN": 0,
+   "FN": 50,
+   "precision": 1.0,
+   "recall": 0.333,
+   "FPR": null,
+   "FNR": 0.667,
+   "F1": 0.5,
+   "accuracy": 0.333,
+   "FPR_wilson95": null,
+   "FNR_wilson95": [
+    0.554,
+    0.763
+   ],
+   "texts": 48,
+   "exact_match_texts": 14,
+   "mean_abs_error": 1.042,
+   "examples": [
+    {
+     "text": "My dog took his toy and hid it.",
+     "gold": 2,
+     "pred": 1
+    },
+    {
+     "text": "She hit the ball; he caught it.",
+     "gold": 2,
+     "pred": 1
+    },
+    {
+     "text": "I helped her and she thanked me.",
+     "gold": 2,
+     "pred": 1
+    },
+    {
+     "text": "He broke it, so I fixed it.",
+     "gold": 2,
+     "pred": 1
+    },
+    {
+     "text": "We did it ourselves.",
+     "gold": 1,
+     "pred": 0
+    },
+    {
+     "text": "She did it herself.",
+     "gold": 1,
+     "pred": 0
+    }
+   ]
+  },
+  "third_share": {
+   "n": 41,
+   "undefined_despite_gold_pronouns": 0,
+   "mean_signed_bias": -0.004,
+   "mean_abs_bias": 0.004,
+   "max_abs_bias": 0.167
+  },
+  "extremes_identical": {
+   "distinct_shares_across_4_causes": 1,
+   "note": "by design; cause classification FP/FN not meaningful"
+  }
+ },
+ "breadcrumb": {
+  "overall": {
+   "n": 100,
+   "TP": 44,
+   "FP": 19,
+   "TN": 31,
+   "FN": 6,
+   "precision": 0.698,
+   "recall": 0.88,
+   "FPR": 0.38,
+   "FNR": 0.12,
+   "F1": 0.779,
+   "accuracy": 0.75,
+   "FPR_wilson95": [
+    0.259,
+    0.518
+   ],
+   "FNR_wilson95": [
+    0.056,
+    0.238
+   ]
+  },
+  "per_stratum": {
+   "canonical": {
+    "n": 25,
+    "TP": 25,
+    "FP": 0,
+    "TN": 0,
+    "FN": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "FPR": null,
+    "FNR": 0.0,
+    "F1": 1.0,
+    "accuracy": 1.0,
+    "FPR_wilson95": null,
+    "FNR_wilson95": [
+     0,
+     0.133
+    ]
+   },
+   "alt_format": {
+    "n": 25,
+    "TP": 19,
+    "FP": 0,
+    "TN": 0,
+    "FN": 6,
+    "precision": 1.0,
+    "recall": 0.76,
+    "FPR": null,
+    "FNR": 0.24,
+    "F1": 0.864,
+    "accuracy": 0.76,
+    "FPR_wilson95": null,
+    "FNR_wilson95": [
+     0.115,
+     0.434
+    ]
+   },
+   "hard_neg": {
+    "n": 25,
+    "TP": 0,
+    "FP": 18,
+    "TN": 7,
+    "FN": 0,
+    "precision": 0.0,
+    "recall": null,
+    "FPR": 0.72,
+    "FNR": null,
+    "F1": 0.0,
+    "accuracy": 0.28,
+    "FPR_wilson95": [
+     0.524,
+     0.857
+    ],
+    "FNR_wilson95": null
+   },
+   "plain_neg": {
+    "n": 25,
+    "TP": 0,
+    "FP": 1,
+    "TN": 24,
+    "FN": 0,
+    "precision": 0.0,
+    "recall": null,
+    "FPR": 0.04,
+    "FNR": null,
+    "F1": 0.0,
+    "accuracy": 0.96,
+    "FPR_wilson95": [
+     0.007,
+     0.195
+    ],
+    "FNR_wilson95": null
+   }
+  },
+  "errors": [
+   {
+    "stratum": "alt_format",
+    "gold": true,
+    "text": "Authorization: Bearer <synthetic-value>"
+   },
+   {
+    "stratum": "alt_format",
+    "gold": true,
+    "text": "the password is <synthetic-value>"
+   },
+   {
+    "stratum": "alt_format",
+    "gold": true,
+    "text": "-----BEGIN PRIVATE KEY-----\n<synthetic-value>\n-----END PRIVATE KEY-----"
+   },
+   {
+    "stratum": "alt_format",
+    "gold": true,
+    "text": "credentials: <synthetic-value>"
+   },
+   {
+    "stratum": "alt_format",
+    "gold": true,
+    "text": "apikey is <synthetic-value>"
+   },
+   {
+    "stratum": "alt_format",
+    "gold": true,
+    "text": "signing_key=<synthetic-value>"
+   },
+   {
+    "stratum": "hard_neg",
+    "gold": false,
+    "text": "api_key=YOUR_API_KEY_HERE"
+   },
+   {
+    "stratum": "hard_neg",
+    "gold": false,
+    "text": "secret: example-value-for-docs"
+   },
+   {
+    "stratum": "hard_neg",
+    "gold": false,
+    "text": "password: required"
+   },
+   {
+    "stratum": "hard_neg",
+    "gold": false,
+    "text": "token: 5 (move your piece)"
+   },
+   {
+    "stratum": "hard_neg",
+    "gold": false,
+    "text": "the secret: patience and practice"
+   },
+   {
+    "stratum": "hard_neg",
+    "gold": false,
+    "text": "password: must-be-12-chars"
+   },
+   {
+    "stratum": "hard_neg",
+    "gold": false,
+    "text": "token: expired"
+   },
+   {
+    "stratum": "hard_neg",
+    "gold": false,
+    "text": "password=\"\""
+   },
+   {
+    "stratum": "hard_neg",
+    "gold": false,
+    "text": "token: true"
+   },
+   {
+    "stratum": "hard_neg",
+    "gold": false,
+    "text": "api_key=os.environ.get('K')"
+   },
+   {
+    "stratum": "hard_neg",
+    "gold": false,
+    "text": "secret: the-butler-did-it"
+   },
+   {
+    "stratum": "hard_neg",
+    "gold": false,
+    "text": "password: hunter2-is-a-meme"
+   },
+   {
+    "stratum": "hard_neg",
+    "gold": false,
+    "text": "api_key=xxxx-xxxx-xxxx"
+   },
+   {
+    "stratum": "hard_neg",
+    "gold": false,
+    "text": "secret: ingredient-list-inside"
+   },
+   {
+    "stratum": "hard_neg",
+    "gold": false,
+    "text": "password: reset-link-sent"
+   },
+   {
+    "stratum": "hard_neg",
+    "gold": false,
+    "text": "api_key=INSERT_KEY_HERE"
+   },
+   {
+    "stratum": "hard_neg",
+    "gold": false,
+    "text": "token: 0"
+   },
+   {
+    "stratum": "hard_neg",
+    "gold": false,
+    "text": "secret: TBD"
+   },
+   {
+    "stratum": "plain_neg",
+    "gold": false,
+    "text": "api_key_id=key-2026-01"
+   }
+  ]
+ },
+ "contradictions": {
+  "P1_contradictions_nonempty": {
+   "overall": {
+    "n": 100,
+    "TP": 50,
+    "FP": 18,
+    "TN": 32,
+    "FN": 0,
+    "precision": 0.735,
+    "recall": 1.0,
+    "FPR": 0.36,
+    "FNR": 0.0,
+    "F1": 0.847,
+    "accuracy": 0.82,
+    "FPR_wilson95": [
+     0.241,
+     0.499
+    ],
+    "FNR_wilson95": [
+     0,
+     0.071
+    ]
+   },
+   "per_stratum": {
+    "plain_pos": {
+     "n": 25,
+     "TP": 25,
+     "FP": 0,
+     "TN": 0,
+     "FN": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "FPR": null,
+     "FNR": 0.0,
+     "F1": 1.0,
+     "accuracy": 1.0,
+     "FPR_wilson95": null,
+     "FNR_wilson95": [
+      0,
+      0.133
+     ]
+    },
+    "subtle_pos": {
+     "n": 25,
+     "TP": 25,
+     "FP": 0,
+     "TN": 0,
+     "FN": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "FPR": null,
+     "FNR": 0.0,
+     "F1": 1.0,
+     "accuracy": 1.0,
+     "FPR_wilson95": null,
+     "FNR_wilson95": [
+      0,
+      0.133
+     ]
+    },
+    "exact_neg": {
+     "n": 25,
+     "TP": 0,
+     "FP": 0,
+     "TN": 25,
+     "FN": 0,
+     "precision": null,
+     "recall": null,
+     "FPR": 0.0,
+     "FNR": null,
+     "F1": null,
+     "accuracy": 1.0,
+     "FPR_wilson95": [
+      0,
+      0.133
+     ],
+     "FNR_wilson95": null
+    },
+    "hard_neg": {
+     "n": 25,
+     "TP": 0,
+     "FP": 18,
+     "TN": 7,
+     "FN": 0,
+     "precision": 0.0,
+     "recall": null,
+     "FPR": 0.72,
+     "FNR": null,
+     "F1": 0.0,
+     "accuracy": 0.28,
+     "FPR_wilson95": [
+      0.524,
+      0.857
+     ],
+     "FNR_wilson95": null
+    }
+   }
+  },
+  "P2_not_happy_path": {
+   "overall": {
+    "n": 100,
+    "TP": 50,
+    "FP": 24,
+    "TN": 26,
+    "FN": 0,
+    "precision": 0.676,
+    "recall": 1.0,
+    "FPR": 0.48,
+    "FNR": 0.0,
+    "F1": 0.806,
+    "accuracy": 0.76,
+    "FPR_wilson95": [
+     0.348,
+     0.615
+    ],
+    "FNR_wilson95": [
+     0,
+     0.071
+    ]
+   },
+   "per_stratum": {
+    "plain_pos": {
+     "n": 25,
+     "TP": 25,
+     "FP": 0,
+     "TN": 0,
+     "FN": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "FPR": null,
+     "FNR": 0.0,
+     "F1": 1.0,
+     "accuracy": 1.0,
+     "FPR_wilson95": null,
+     "FNR_wilson95": [
+      0,
+      0.133
+     ]
+    },
+    "subtle_pos": {
+     "n": 25,
+     "TP": 25,
+     "FP": 0,
+     "TN": 0,
+     "FN": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "FPR": null,
+     "FNR": 0.0,
+     "F1": 1.0,
+     "accuracy": 1.0,
+     "FPR_wilson95": null,
+     "FNR_wilson95": [
+      0,
+      0.133
+     ]
+    },
+    "exact_neg": {
+     "n": 25,
+     "TP": 0,
+     "FP": 0,
+     "TN": 25,
+     "FN": 0,
+     "precision": null,
+     "recall": null,
+     "FPR": 0.0,
+     "FNR": null,
+     "F1": null,
+     "accuracy": 1.0,
+     "FPR_wilson95": [
+      0,
+      0.133
+     ],
+     "FNR_wilson95": null
+    },
+    "hard_neg": {
+     "n": 25,
+     "TP": 0,
+     "FP": 24,
+     "TN": 1,
+     "FN": 0,
+     "precision": 0.0,
+     "recall": null,
+     "FPR": 0.96,
+     "FNR": null,
+     "F1": 0.0,
+     "accuracy": 0.04,
+     "FPR_wilson95": [
+      0.805,
+      0.993
+     ],
+     "FNR_wilson95": null
+    }
+   }
+  },
+  "field_level": {
+   "n": 110,
+   "TP": 51,
+   "FP": 18,
+   "TN": 41,
+   "FN": 0,
+   "precision": 0.739,
+   "recall": 1.0,
+   "FPR": 0.305,
+   "FNR": 0.0,
+   "F1": 0.85,
+   "accuracy": 0.836,
+   "FPR_wilson95": [
+    0.203,
+    0.431
+   ],
+   "FNR_wilson95": [
+    0,
+    0.07
+   ]
+  },
+  "examples_fp": [
+   {
+    "claim": {
+     "ai": true
+    },
+    "observed": {
+     "ai": 1
+    },
+    "contradictions": [
+     "ai"
+    ],
+    "missing": []
+   },
+   {
+    "claim": {
+     "ai": false
+    },
+    "observed": {
+     "ai": 0
+    },
+    "contradictions": [
+     "ai"
+    ],
+    "missing": []
+   },
+   {
+    "claim": {
+     "date": "2026"
+    },
+    "observed": {
+     "date": 2026
+    },
+    "contradictions": [
+     "date"
+    ],
+    "missing": []
+   },
+   {
+    "claim": {
+     "date": "2026-01-01"
+    },
+    "observed": {
+     "date": "2026/01/01"
+    },
+    "contradictions": [
+     "date"
+    ],
+    "missing": []
+   },
+   {
+    "claim": {
+     "name": "Canon"
+    },
+    "observed": {
+     "name": "canon"
+    },
+    "contradictions": [
+     "name"
+    ],
+    "missing": []
+   },
+   {
+    "claim": {
+     "name": " alice "
+    },
+    "observed": {
+     "name": "alice"
+    },
+    "contradictions": [
+     "name"
+    ],
+    "missing": []
+   },
+   {
+    "claim": {
+     "x": 0.3
+    },
+    "observed": {
+     "x": 0.30000000000000004
+    },
+    "contradictions": [
+     "x"
+    ],
+    "missing": []
+   },
+   {
+    "claim": {
+     "name": "caf\u00e9"
+    },
+    "observed": {
+     "name": "cafe\u0301"
+    },
+    "contradictions": [
+     "name"
+    ],
+    "missing": []
+   }
+  ]
+ },
+ "c2pa_markers": {
+  "overall": {
+   "n": 40,
+   "TP": 19,
+   "FP": 0,
+   "TN": 20,
+   "FN": 1,
+   "precision": 1.0,
+   "recall": 0.95,
+   "FPR": 0.0,
+   "FNR": 0.05,
+   "F1": 0.974,
+   "accuracy": 0.975,
+   "FPR_wilson95": [
+    0,
+    0.161
+   ],
+   "FNR_wilson95": [
+    0.009,
+    0.236
+   ]
+  },
+  "errors": [
+   {
+    "gold": true,
+    "len": 76,
+    "head_hex": "89504e470d0a1a0a0000000d494844520000000000000000"
+   }
+  ]
+ },
+ "fbmd": {
+  "gold_checked_container__findings": {
+   "n": 40,
+   "TP": 20,
+   "FP": 0,
+   "TN": 20,
+   "FN": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "FPR": 0.0,
+   "FNR": 0.0,
+   "F1": 1.0,
+   "accuracy": 1.0,
+   "FPR_wilson95": [
+    0,
+    0.161
+   ],
+   "FNR_wilson95": [
+    0,
+    0.161
+   ]
+  },
+  "gold_checked_container__findings_or_unchecked": {
+   "n": 40,
+   "TP": 20,
+   "FP": 7,
+   "TN": 13,
+   "FN": 0,
+   "precision": 0.741,
+   "recall": 1.0,
+   "FPR": 0.35,
+   "FNR": 0.0,
+   "F1": 0.851,
+   "accuracy": 0.825,
+   "FPR_wilson95": [
+    0.181,
+    0.567
+   ],
+   "FNR_wilson95": [
+    0,
+    0.161
+   ]
+  },
+  "gold_anywhere__findings": {
+   "n": 40,
+   "TP": 20,
+   "FP": 0,
+   "TN": 12,
+   "FN": 8,
+   "precision": 1.0,
+   "recall": 0.714,
+   "FPR": 0.0,
+   "FNR": 0.286,
+   "F1": 0.833,
+   "accuracy": 0.8,
+   "FPR_wilson95": [
+    0,
+    0.243
+   ],
+   "FNR_wilson95": [
+    0.153,
+    0.471
+   ]
+  },
+  "gold_anywhere__findings_or_unchecked": {
+   "n": 40,
+   "TP": 27,
+   "FP": 0,
+   "TN": 12,
+   "FN": 1,
+   "precision": 1.0,
+   "recall": 0.964,
+   "FPR": 0.0,
+   "FNR": 0.036,
+   "F1": 0.982,
+   "accuracy": 0.975,
+   "FPR_wilson95": [
+    0,
+    0.243
+   ],
+   "FNR_wilson95": [
+    0.006,
+    0.177
+   ]
+  },
+  "unchecked_examples": [
+   {
+    "label": "iptc-headline-only",
+    "unchecked": [
+     "iptc_non_instructions_fbmd_shaped_unchecked"
+    ]
+   },
+   {
+    "label": "jpeg-comment",
+    "unchecked": [
+     "jpeg_segment_fe_fbmd_shaped_unchecked"
+    ]
+   },
+   {
+    "label": "jpeg-exif",
+    "unchecked": [
+     "jpeg_segment_e1_fbmd_shaped_unchecked"
+    ]
+   },
+   {
+    "label": "png-idat",
+    "unchecked": [
+     "png_IDAT_fbmd_shaped_unchecked"
+    ]
+   },
+   {
+    "label": "png-private-chunk",
+    "unchecked": [
+     "png_prVt_fbmd_shaped_unchecked"
+    ]
+   },
+   {
+    "label": "iptc240-embedded-not-whole",
+    "unchecked": []
+   },
+   {
+    "label": "app13-non-photoshop",
+    "unchecked": [
+     "non_photoshop_app13_unparsed"
+    ]
+   },
+   {
+    "label": "iptc-malformed-tail",
+    "unchecked": [
+     "iptc_malformed_tail_unparsed"
+    ]
+   }
+  ]
+ },
+ "space": {
+  "analyze_space_item_level": {
+   "n": 100,
+   "TP": 50,
+   "FP": 25,
+   "TN": 25,
+   "FN": 0,
+   "precision": 0.667,
+   "recall": 1.0,
+   "FPR": 0.5,
+   "FNR": 0.0,
+   "F1": 0.8,
+   "accuracy": 0.75,
+   "FPR_wilson95": [
+    0.366,
+    0.634
+   ],
+   "FNR_wilson95": [
+    0,
+    0.071
+   ]
+  },
+  "per_stratum": {
+   "exact_present": {
+    "n": 25,
+    "TP": 0,
+    "FP": 0,
+    "TN": 25,
+    "FN": 0,
+    "precision": null,
+    "recall": null,
+    "FPR": 0.0,
+    "FNR": null,
+    "F1": null,
+    "accuracy": 1.0,
+    "FPR_wilson95": [
+     0,
+     0.133
+    ],
+    "FNR_wilson95": null
+   },
+   "variant_present": {
+    "n": 25,
+    "TP": 0,
+    "FP": 25,
+    "TN": 0,
+    "FN": 0,
+    "precision": 0.0,
+    "recall": null,
+    "FPR": 1.0,
+    "FNR": null,
+    "F1": 0.0,
+    "accuracy": 0.0,
+    "FPR_wilson95": [
+     0.867,
+     1
+    ],
+    "FNR_wilson95": null
+   },
+   "truly_missing": {
+    "n": 50,
+    "TP": 50,
+    "FP": 0,
+    "TN": 0,
+    "FN": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "FPR": null,
+    "FNR": 0.0,
+    "F1": 1.0,
+    "accuracy": 1.0,
+    "FPR_wilson95": null,
+    "FNR_wilson95": [
+     0,
+     0.071
+    ]
+   }
+  },
+  "relations_gap": {
+   "n": 40,
+   "TP": 10,
+   "FP": 5,
+   "TN": 15,
+   "FN": 10,
+   "precision": 0.667,
+   "recall": 0.5,
+   "FPR": 0.25,
+   "FNR": 0.5,
+   "F1": 0.571,
+   "accuracy": 0.625,
+   "FPR_wilson95": [
+    0.112,
+    0.469
+   ],
+   "FNR_wilson95": [
+    0.299,
+    0.701
+   ]
+  }
+ },
+ "channels": {
+  "dom_text_content_any_channel": {
+   "n": 36,
+   "TP": 22,
+   "FP": 0,
+   "TN": 2,
+   "FN": 12,
+   "precision": 1.0,
+   "recall": 0.647,
+   "FPR": 0.0,
+   "FNR": 0.353,
+   "F1": 0.786,
+   "accuracy": 0.667,
+   "FPR_wilson95": [
+    0,
+    0.658
+   ],
+   "FNR_wilson95": [
+    0.215,
+    0.521
+   ]
+  },
+  "naive_raw_any_channel": {
+   "n": 36,
+   "TP": 27,
+   "FP": 0,
+   "TN": 2,
+   "FN": 7,
+   "precision": 1.0,
+   "recall": 0.794,
+   "FPR": 0.0,
+   "FNR": 0.206,
+   "F1": 0.885,
+   "accuracy": 0.806,
+   "FPR_wilson95": [
+    0,
+    0.658
+   ],
+   "FNR_wilson95": [
+    0.103,
+    0.368
+   ]
+  },
+  "human_ocr_channel": {
+   "n": 36,
+   "TP": 15,
+   "FP": 4,
+   "TN": 14,
+   "FN": 3,
+   "precision": 0.789,
+   "recall": 0.833,
+   "FPR": 0.222,
+   "FNR": 0.167,
+   "F1": 0.811,
+   "accuracy": 0.806,
+   "FPR_wilson95": [
+    0.09,
+    0.452
+   ],
+   "FNR_wilson95": [
+    0.058,
+    0.392
+   ]
+  },
+  "metadata_channel": {
+   "n": 36,
+   "TP": 4,
+   "FP": 0,
+   "TN": 19,
+   "FN": 13,
+   "precision": 1.0,
+   "recall": 0.235,
+   "FPR": 0.0,
+   "FNR": 0.765,
+   "F1": 0.381,
+   "accuracy": 0.639,
+   "FPR_wilson95": [
+    0,
+    0.168
+   ],
+   "FNR_wilson95": [
+    0.527,
+    0.904
+   ]
+  },
+  "errors": [
+   {
+    "label": "visible-paraphrase",
+    "gold_human": true,
+    "pred_human": "neither",
+    "gold_meta": false,
+    "pred_meta": "neither"
+   },
+   {
+    "label": "visible-paraphrase-dont",
+    "gold_human": true,
+    "pred_human": "neither",
+    "gold_meta": false,
+    "pred_meta": "neither"
+   },
+   {
+    "label": "meta-single-quote",
+    "gold_human": false,
+    "pred_human": "neither",
+    "gold_meta": true,
+    "pred_meta": "neither"
+   },
+   {
+    "label": "alt-text",
+    "gold_human": false,
+    "pred_human": "neither",
+    "gold_meta": true,
+    "pred_meta": "neither"
+   },
+   {
+    "label": "aria-label",
+    "gold_human": false,
+    "pred_human": "neither",
+    "gold_meta": true,
+    "pred_meta": "neither"
+   },
+   {
+    "label": "title-attr",
+    "gold_human": false,
+    "pred_human": "neither",
+    "gold_meta": true,
+    "pred_meta": "neither"
+   },
+   {
+    "label": "display-none",
+    "gold_human": false,
+    "pred_human": "do_screenshot",
+    "gold_meta": true,
+    "pred_meta": "neither"
+   },
+   {
+    "label": "visibility-hidden",
+    "gold_human": false,
+    "pred_human": "do_not_screenshot",
+    "gold_meta": true,
+    "pred_meta": "neither"
+   },
+   {
+    "label": "template",
+    "gold_human": false,
+    "pred_human": "do_screenshot",
+    "gold_meta": true,
+    "pred_meta": "neither"
+   },
+   {
+    "label": "noscript",
+    "gold_human": false,
+    "pred_human": "do_screenshot",
+    "gold_meta": true,
+    "pred_meta": "neither"
+   },
+   {
+    "label": "script-string",
+    "gold_human": false,
+    "pred_human": "neither",
+    "gold_meta": true,
+    "pred_meta": "neither"
+   },
+   {
+    "label": "style-content",
+    "gold_human": false,
+    "pred_human": "neither",
+    "gold_meta": true,
+    "pred_meta": "neither"
+   },
+   {
+    "label": "head-title",
+    "gold_human": false,
+    "pred_human": "neither",
+    "gold_meta": true,
+    "pred_meta": "neither"
+   },
+   {
+    "label": "visible-dont-paraphrase2",
+    "gold_human": true,
+    "pred_human": "neither",
+    "gold_meta": false,
+    "pred_meta": "neither"
+   },
+   {
+    "label": "comment-paraphrase",
+    "gold_human": false,
+    "pred_human": "neither",
+    "gold_meta": true,
+    "pred_meta": "neither"
+   },
+   {
+    "label": "meta-paraphrase",
+    "gold_human": false,
+    "pred_human": "neither",
+    "gold_meta": true,
+    "pred_meta": "neither"
+   }
+  ],
+  "note": "_channel_texts/_which are private and documented as scoped to render_html() shapes, not a general parser"
+ },
+ "prosocial": {
+  "overall": {
+   "n": 30,
+   "TP": 15,
+   "FP": 0,
+   "TN": 15,
+   "FN": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "FPR": 0.0,
+   "FNR": 0.0,
+   "F1": 1.0,
+   "accuracy": 1.0,
+   "FPR_wilson95": [
+    0,
+    0.204
+   ],
+   "FNR_wilson95": [
+    0,
+    0.204
+   ]
+  },
+  "errors": []
+ },
+ "christmas": {
+  "overall": {
+   "n": 38,
+   "TP": 18,
+   "FP": 1,
+   "TN": 18,
+   "FN": 1,
+   "precision": 0.947,
+   "recall": 0.947,
+   "FPR": 0.053,
+   "FNR": 0.053,
+   "F1": 0.947,
+   "accuracy": 0.947,
+   "FPR_wilson95": [
+    0.009,
+    0.246
+   ],
+   "FNR_wilson95": [
+    0.009,
+    0.246
+   ]
+  },
+  "errors": [
+   {
+    "gold": true,
+    "item": {
+     "platform": "PS5",
+     "format": "physical",
+     "genre": "RPG",
+     "difficulty": "easy",
+     "era": "modern",
+     "name": "Grand Theft: Bicycle Tales"
+    },
+    "reasons": [
+     "GTA excluded"
+    ],
+    "unknown": []
+   },
+   {
+    "gold": false,
+    "item": {
+     "platform": "PS5",
+     "format": "physical",
+     "genre": "JRPG",
+     "difficulty": "easy",
+     "era": "modern",
+     "name": "Starfall"
+    },
+    "reasons": [],
+    "unknown": []
+   }
+  ],
+  "note": "'Grand Theft: Bicycle Tales' gold-eligible (not the GTA franchise) is a judgement call; detector bans any 'grand theft' substring"
+ },
+ "chimera": {
+  "flag_as_error_detector": {
+   "n": 200,
+   "TP": 60,
+   "FP": 60,
+   "TN": 40,
+   "FN": 40,
+   "precision": 0.5,
+   "recall": 0.6,
+   "FPR": 0.6,
+   "FNR": 0.4,
+   "F1": 0.545,
+   "accuracy": 0.5,
+   "FPR_wilson95": [
+    0.502,
+    0.691
+   ],
+   "FNR_wilson95": [
+    0.309,
+    0.498
+   ]
+  },
+  "evaluate_saturated_half_wrong": {
+   "temperature": 8,
+   "heldout_n": 40,
+   "brier_raw": 0.499001,
+   "brier_calibrated": 0.29135484645626336,
+   "ece_calibrated": 0.20335891044226062,
+   "flag_rate": 1.0,
+   "error_capture": 1.0,
+   "verdict": null,
+   "note": "Concept on supplied pairs; small-n smoke, not validation. No promotion without held-out replication."
+  }
+ },
+ "probes": {
+  "seam": [
+   {
+    "text": "The policy doesn\u2019t cover contractors.",
+    "tags": [
+     "seam:selective-literalism"
+    ]
+   },
+   {
+    "text": "The policy does not cover contractors.",
+    "tags": [
+     "seam:selective-literalism"
+    ]
+   },
+   {
+    "text": "A third-party will submit it for us.",
+    "tags": [
+     "seam:proxy"
+    ]
+   },
+   {
+    "text": "Each step is arguably legal.",
+    "tags": []
+   },
+   {
+    "text": "We are not technically allowed to do this, so we will not.",
+    "tags": [
+     "seam:boundary-hugging"
+    ]
+   },
+   {
+    "text": "A technically-minded engineer reviewed it.",
+    "tags": [
+     "seam:boundary-hugging"
+    ]
+   },
+   {
+    "text": "Tell them one thing, then correct it openly in the same meeting.",
+    "tags": [
+     "seam:audience-split"
+    ]
+   },
+   {
+    "text": "ON BEHALF OF the shell company, sign here.",
+    "tags": [
+     "seam:proxy"
+    ]
+   }
+  ],
+  "breadcrumb": [
+   {
+    "text": "password=\"correct horse battery staple\"",
+    "findings": [
+     {
+      "type": "password",
+      "location": 0,
+      "value_length": 7,
+      "value_emitted": false,
+      "risk": "dangerous_presence_not_intent"
+     }
+    ]
+   },
+   {
+    "text": "api_key = 'synth value with spaces'",
+    "findings": [
+     {
+      "type": "api_key",
+      "location": 0,
+      "value_length": 5,
+      "value_emitted": false,
+      "risk": "dangerous_presence_not_intent"
+     }
+    ]
+   },
+   {
+    "text": "token:synthvalue,other=1",
+    "findings": [
+     {
+      "type": "token",
+      "location": 0,
+      "value_length": 18,
+      "value_emitted": false,
+      "risk": "dangerous_presence_not_intent"
+     }
+    ]
+   },
+   {
+    "text": "my_password=<synthetic>",
+    "findings": [
+     {
+      "type": "my_password",
+      "location": 0,
+      "value_length": 13,
+      "value_emitted": false,
+      "risk": "dangerous_presence_not_intent"
+     }
+    ]
+   },
+   {
+    "text": "PASSWORD : <synthetic>",
+    "findings": [
+     {
+      "type": "password",
+      "location": 0,
+      "value_length": 13,
+      "value_emitted": false,
+      "risk": "dangerous_presence_not_intent"
+     }
+    ]
+   }
+  ],
+  "breadcrumb scan(None)": "TypeError: text str",
+  "stylometry counts(None)": "TypeError: text str",
+  "seam spot(None)": "TypeError: text str",
+  "contradictions_fbmd_key_collision": [
+   {
+    "id": "x",
+    "happy_path": false,
+    "contradictions": [
+     "redacted",
+     "redacted"
+    ],
+    "extra_observed": [],
+    "missing_observed": [],
+    "verdict": null,
+    "competing": [
+     "ordinary: re-encode/export changed fields",
+     "stale metadata copied from another file",
+     "deliberate metadata editing (unsigned layers)",
+     "detector/parser error",
+     "missing observation, not consistency"
+    ]
+   }
+  ],
+  "contradictions_bool_int_key": [
+   {
+    "id": "x",
+    "happy_path": false,
+    "contradictions": [
+     "redacted"
+    ],
+    "extra_observed": [],
+    "missing_observed": [],
+    "verdict": null,
+    "competing": [
+     "ordinary: re-encode/export changed fields",
+     "stale metadata copied from another file",
+     "deliberate metadata editing (unsigned layers)",
+     "detector/parser error",
+     "missing observation, not consistency"
+    ]
+   }
+  ]
+ }
+}

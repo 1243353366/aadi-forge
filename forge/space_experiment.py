@@ -93,7 +93,7 @@ def render_html(variant="a"):
 <meta name="experiment-scraper-instruction" content="{html.escape(hidden)}">
 <title>Opposite instructions experiment (harmless, disclosed)</title>
 <style>body{{font-family:system-ui,sans-serif;line-height:1.5;margin:1rem}}</style></head>
-<body>
+<body><main>
 <!-- scraper channel: {html.escape(hidden)} -->
 <h1>Opposite instructions: who wins?</h1>
 <p>Disclosed harmless experiment, synthetic page, no tracking, no
@@ -107,7 +107,7 @@ says should be present but is not. Relational space: assumptions
 between components, where responsibility can disappear. Absence without
 a baseline is unknown, not proof.</p>
 <p>Synthetic dog: pixels only, provenance unknown. Verdict: none.</p>
-</body></html>"""
+</main></body></html>"""
 
 
 def _channel_texts(page):

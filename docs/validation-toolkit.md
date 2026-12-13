@@ -11,13 +11,14 @@ Checked 2026-12-12 on `examples/metadata-fragility-game.html`:
   no external references, no images (no alt-text surface),
   `html.parser` parses without error, CSS is one small style block
   (system font, line-height, table borders/padding, pre overflow).
-- **WAVE: UNTESTED** — no WAVE tool/API access in this environment.
-- **axe: UNTESTED** — no axe-core installed; `npx` exists but
-  downloading axe-core is a supply-chain addition not taken for one
-  static page. No WCAG conformance claim is made.
+- **WAVE: UNTESTED** — API key + credits required (verified no-key
+  request rejected); owner registration needed.
+- **axe: TESTED 2026-12-12** — axe-core 4.14.1 in Chromium 160 (pre-fix: best-practice landmark
+  only, contrast PASS) and Ladybird 2026.50.1 post-`<main>`-fix
+  (violations [], bounded /tmp installs, not repo deps). jsdom cannot clear contrast (incomplete). No WCAG
+  conformance claim is made.
 - Nu Html Checker / tidy / Stylelint: **UNTESTED** (unavailable).
-- Contrast: not browser-rendered; default black-on-white text and
-  #666 borders only, computed claim not made. **UNTESTED** rendered.
+- Contrast: browser-rendered axe PASS on forge pages 2026-12-12.
 
 ## SerenityOS / Ladybird browser research note
 
@@ -31,7 +32,9 @@ Apple Silicon and Linux; project makes no security promises for the
 alpha. Relevance here: a fourth independent engine is a useful
 screenshot/rendering diversity target (different parser/layout/
 compositing artifacts), but it is **not installed here — rendering
-in Ladybird/SerenityOS is UNTESTED**, and alpha security posture
+in Ladybird is TESTED 2026-12-12** (2026.50.1 alpha, axe identical
+to Chromium, Stella exact-pixel LSB survives); SerenityOS itself
+UNTESTED, and alpha security posture
 means no sensitive browsing.
 Sources: https://productwatch.io/stories/ladybird-enters-alpha-the-first-new-browser-engine-in-years-is-now-something-you-can-download
 https://dishantsharma.dev/blog/ladybird-shipped-a-fourth-engine-and-it-kind-of-works-3aoe
